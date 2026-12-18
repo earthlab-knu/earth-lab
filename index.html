@@ -242,6 +242,20 @@ th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line);vert
 th{font-size:13px;color:var(--muted);font-weight:600}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;color:var(--muted)}.stack td:empty{display:none}}
 
+/* office hours */
+.office{background:var(--bg2)}
+.oh{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(32px,5vw,72px);align-items:center}
+.oh .k{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+.steps{margin:22px 0 28px;padding-inline-start:1.3em;color:var(--muted);display:grid;gap:6px}
+.steps li::marker{color:var(--accent);font-weight:700}
+.days{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.days li{background:var(--card);border-left:4px solid var(--accent);padding:26px 28px;border-radius:2px}
+.days b{display:block;font:700 30px/1.1 Rajdhani,"Noto Sans KR",sans-serif;letter-spacing:.04em}
+.days time{display:block;margin-top:6px;font:500 24px/1.2 Rajdhani,sans-serif;color:#f2a070}
+.days li.where{background:none;border:0;padding:0 4px;color:var(--muted);font-size:15px}
+#bookbtn[aria-disabled=true]{background:#4a5a6e;pointer-events:none}
+@media(max-width:800px){.oh{grid-template-columns:minmax(0,1fr)}}
+
 /* join + footer */
 .join{background:linear-gradient(150deg,#b8512b,#6b3346 55%,#1c2747)}
 .join .wrap{text-align:center}
@@ -304,6 +318,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
     <a href="#patents"><span class="en">Patents &amp; honors</span><span class="ko">특허·수상</span></a>
     <a href="#facilities"><span class="en">Facilities</span><span class="ko">장비</span></a>
     <a href="#people"><span class="en">People</span><span class="ko">구성원</span></a>
+    <a href="#office-hours"><span class="en">Office hours</span><span class="ko">오피스 아워</span></a>
     <a href="#join"><span class="en">Join the lab</span><span class="ko">함께하기</span></a>
   </nav>
 </div>
@@ -630,6 +645,31 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
   </div>
 </section>
 
+<!-- OFFICE HOURS -->
+<section class="band office" id="office-hours">
+  <div class="wrap">
+    <div class="oh">
+      <div>
+        <p class="k"><span class="en">For students</span><span class="ko">학생 여러분께</span></p>
+        <h2><span class="en">Office hours</span><span class="ko">오피스 아워</span></h2>
+        <p class="lead"><span class="en">Any student is welcome: questions about a course, research, graduate school or careers. Pick a free slot, enter your name and come by.</span><span class="ko">수업, 연구, 대학원 진학, 진로 등 어떤 내용이든 학생 누구나 환영합니다. 빈 시간을 골라 이름만 적고 찾아오세요.</span></p>
+        <ol class="steps">
+          <li><span class="en">Choose a free time slot</span><span class="ko">비어 있는 시간 선택</span></li>
+          <li><span class="en">Enter your name (and email for the confirmation)</span><span class="ko">이름 입력 (확인 메일을 받을 이메일 포함)</span></li>
+          <li><span class="en">Come to Room 212, Engineering Building 1 at that time</span><span class="ko">예약한 시간에 공학1호관 212호로 방문</span></li>
+        </ol>
+        <a class="btn" id="bookbtn" href="#office-hours" aria-disabled="true"><span class="en">Book a slot</span><span class="ko">예약하기</span></a>
+        <p class="note" id="booknote"><span class="en">Online booking opens at the start of the semester.</span><span class="ko">온라인 예약은 학기 시작과 함께 열립니다.</span></p>
+      </div>
+      <ul class="days">
+        <li><b><span class="en">Tuesday</span><span class="ko">화요일</span></b><time>16:00 – 18:00</time></li>
+        <li><b><span class="en">Thursday</span><span class="ko">목요일</span></b><time>16:00 – 18:00</time></li>
+        <li class="where"><span class="en">30-minute slots · Room 212, Engineering Building 1 · Korea time (KST)</span><span class="ko">30분 단위 · 공학1호관 212호 · 한국 시간 기준</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <!-- JOIN -->
 <section class="band join" id="join">
   <div class="wrap">
@@ -677,6 +717,14 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
     medal: '<svg viewBox="0 0 100 100"><path d="M34,10 L50,40 L66,10" stroke="#fff" stroke-width="4" fill="none"/><circle cx="50" cy="62" r="24" fill="none" stroke="#fff" stroke-width="4"/><path d="M50,50 l4,9 10,1 -8,6 3,10 -9,-6 -9,6 3,-10 -8,-6 10,-1z" fill="#fff"/></svg>',
     net: '<svg viewBox="0 0 100 100"><g fill="none" stroke="#fff" stroke-width="3"><circle cx="30" cy="40" r="12"/><circle cx="54" cy="40" r="12"/><circle cx="78" cy="40" r="12"/><circle cx="42" cy="62" r="12"/><circle cx="66" cy="62" r="12"/></g><path d="M10,24 H92" stroke="#fff" stroke-width="4"/></svg>'
   };
+  // Office hours: paste the Google Calendar booking page link between the quotes to open booking.
+  const BOOKING_URL = 'https://calendar.app.google/cxS2Aj9FsUCKYs3V9';
+  if (BOOKING_URL) {
+    const b = document.getElementById('bookbtn');
+    b.href = BOOKING_URL; b.target = '_blank'; b.rel = 'noopener'; b.removeAttribute('aria-disabled');
+    document.getElementById('booknote').hidden = true;
+  }
+
   const bgs = ['linear-gradient(150deg,#b8512b,#6b3346)','linear-gradient(150deg,#1f4d7a,#132a45)','linear-gradient(150deg,#6b3346,#1c2747)','linear-gradient(150deg,#8a6a45,#3a2418)'];
   const news = [
     ['2026','img:images/field-baffles-ringnet.jpg','New paper in Engineering Geology','Engineering Geology 신규 논문','Our real-scale study of a hybrid baffle–flexible barrier system in a natural gully is now published.','자연 계곡에서 배플–유연 방호벽 복합 시스템을 실규모로 검증한 연구가 게재되었습니다.'],
