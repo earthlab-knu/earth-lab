@@ -242,6 +242,19 @@ th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line);vert
 th{font-size:13px;color:var(--muted);font-weight:600}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;color:var(--muted)}.stack td:empty{display:none}}
 
+/* research spotlight */
+.spot{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(28px,4vw,56px);align-items:start;background:var(--card);padding:clamp(24px,3.5vw,44px);border-radius:2px}
+.spot .k{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+.spot h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:14px}
+.spot-txt p{color:var(--muted)}
+.spot .src{font-size:14px;margin-top:16px}
+.spot .src a{color:var(--accent)}
+.spot-figs{display:grid;gap:18px}
+.spot-figs figure{margin:0}
+.spot-figs img{width:100%;display:block;background:#fff;border-radius:2px}
+.spot-figs figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+@media(max-width:900px){.spot{grid-template-columns:minmax(0,1fr)}}
+
 /* office hours */
 .office{background:var(--bg2)}
 .oh{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(32px,5vw,72px);align-items:center}
@@ -462,6 +475,19 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
       <div class="area"><h3><span class="en">Frozen ground engineering</span><span class="ko">동토공학</span></h3><p><span class="en">Ground behaviour under temperature change and the properties of frozen soil, including frost damage in road tunnels.</span><span class="ko">온도변화에 따른 지반 거동과 동토의 특성, 도로터널 동결피해 연구.</span></p></div>
       <div class="area"><h3><span class="en">Monitoring and smart construction</span><span class="ko">정보화시공(계측관리)</span></h3><p><span class="en">Field instrumentation, and evaluating and predicting ground behaviour from monitoring data.</span><span class="ko">현장 계측과 계측 데이터를 이용한 거동 평가 및 예측.</span></p></div>
     </div>
+
+    <div class="spot">
+      <div class="spot-txt">
+        <p class="k"><span class="en">Research spotlight · AI</span><span class="ko">연구 하이라이트 · AI</span></p>
+        <h3><span class="en">Seeing grout underground with resistivity and a neural network</span><span class="ko">전기비저항과 인공신경망으로 땅속 그라우트 형상 확인하기</span></h3>
+        <p><span class="en">Grouting is buried and cannot be inspected directly. We measure cross-hole electrical resistivity tomography (ERT) around a grouted bulb and invert the data with a feed-forward back-propagation neural network (FBNN) that maps apparent resistivity and position to true resistivity. In laboratory tests with conductive grout, the FBNN error was about 15–18% lower than conventional inversion.</span><span class="ko">그라우팅은 땅속에 묻혀 있어 직접 확인하기 어렵습니다. 그라우트 구근 주변에서 시추공 간 전기비저항 토모그래피(ERT)를 측정하고, 겉보기 비저항과 위치로부터 실제 비저항을 추정하는 순전파-역전파 신경망(FBNN)으로 역해석합니다. 전도성 그라우트 실내시험에서 FBNN의 오차는 기존 역해석보다 약 15–18% 작았습니다.</span></p>
+        <p class="src">K.T. Chhun, S.I. Woo, C.-Y. Yune · <i>Science Progress</i> 105(1), 2022 · <a href="https://doi.org/10.1177/00368504221075465">DOI</a> · CC BY-NC</p>
+      </div>
+      <div class="spot-figs">
+        <figure><img src="images/ert-grout-comparison.jpg" alt="Grouted bulb test: real test model, conventional inversion result and FBNN result" loading="lazy"><figcaption><span class="en">Grouted bulb with 3% conductive additive: (a) real test model, (b) conventional inversion, (c) FBNN</span><span class="ko">전도성 재료 3% 그라우트 구근: (a) 실제 시험 모형, (b) 기존 역해석, (c) FBNN</span></figcaption></figure>
+        <figure><img src="images/ert-fbnn-schematic.jpg" alt="FBNN with apparent resistivity, x and z location as inputs and true resistivity as output" loading="lazy"><figcaption><span class="en">FBNN: apparent resistivity and location in, true resistivity out</span><span class="ko">FBNN 구조: 겉보기 비저항·위치 입력 → 실제 비저항 출력</span></figcaption></figure>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -545,6 +571,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
     <div class="year"><b>2022</b><ol>
       <li class="pub"><div class="t">Flume investigation of cylindrical baffles on landslide debris energy dissipation</div><div class="a">B.-J. Kim, <strong>C.-Y. Yune</strong> · <span class="j">Landslides</span> · <a href="https://doi.org/10.1007/s10346-022-01945-0">DOI</a></div></li>
       <li class="pub"><div class="t">Experimental study on the impact dynamics of cylindrical baffles with a rigid barrier against debris flows</div><div class="a">B.-J. Kim, D. Kim, <strong>C.-Y. Yune</strong> · <span class="j">Applied Sciences</span> 12(17), 8632 · <a href="https://doi.org/10.3390/app12178632">DOI</a></div></li>
+      <li class="pub"><div class="t">Inversion of 2D cross-hole electrical resistivity tomography data using artificial neural network</div><div class="a">K.T. Chhun, S.I. Woo, <strong>C.-Y. Yune</strong> · <span class="j">Science Progress</span> 105(1) · <a href="https://doi.org/10.1177/00368504221075465">DOI</a></div></li>
       <li class="pub"><div class="t">Development of liquid soil stabilizer (Ca2+) to reduce long-term embankment settlement</div><div class="a">P. Kaothon, S.-H. Lee, Y.-T. Choi, <strong>C.-Y. Yune</strong> · <span class="j">Transportation Geotechnics</span> 37, 100887 · <a href="https://doi.org/10.1016/j.trgeo.2022.100887">DOI</a></div></li>
     </ol></div>
     <p class="note"><span class="en">Author lists for 2025–2026 papers to be added. Earlier international and domestic papers: </span><span class="ko">2025–2026년 논문 저자 목록은 추가 예정입니다. 이전 국제·국내 논문: </span><a href="https://civil-gw.kangwon.ac.kr/civil/3089/subview.do"><span class="en">full publication list</span><span class="ko">전체 논문 목록</span></a></p>
