@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EARTH Lab</title>
+<title>EARTH Lab | Geotechnical Engineering, Kangwon National University</title>
 <meta name="description" content="EARTH Lab (Energy, AI, Resilience, Testing and Hazards in geotechnics), School of Civil and Environmental Engineering, Kangwon National University. Debris flow experiments from flume to real scale, mitigation structures, energy geotechnics, AI-based ground analysis, soft ground and frozen ground.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,8 +48,9 @@ header.solid{background:#0b1726ee;backdrop-filter:blur(6px)}
 header .wrap{display:flex;align-items:center;gap:14px;min-height:84px;padding-inline:max(5vw,16px);max-width:none}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
 .logo svg{width:58px;height:58px;flex:none}
-.logo b{font:700 26px/.9 Rajdhani,sans-serif;letter-spacing:.04em;display:block}
-.logo small{font:500 12px/1.2 Figtree,"Noto Sans KR",sans-serif;color:#ffffffcc;letter-spacing:.08em;text-transform:uppercase}
+.logo b{font:700 26px/.9 Rajdhani,sans-serif;letter-spacing:.04em;display:block;white-space:nowrap}
+@media(max-width:420px){header .wrap{gap:10px}.logo{gap:9px;min-width:0}.logo svg{width:46px;height:46px}.logo small{font-size:11px;letter-spacing:0;text-transform:none}#lang{padding:0 12px}}
+.logo small{display:block;margin-top:4px;font:500 11px/1.3 Figtree,"Noto Sans KR",sans-serif;color:#ffffffcc;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
 .topnav{display:flex;gap:clamp(18px,2.4vw,34px);margin-right:clamp(8px,1.6vw,22px)}
 .topnav a{font:600 15px/1 Figtree,"Noto Sans KR",sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#fff;padding:12px 0;border-bottom:2px solid transparent;white-space:nowrap}
 .topnav a:hover,.topnav a:focus-visible{border-bottom-color:var(--accent)}
@@ -90,6 +91,8 @@ header.open + #overlay{display:flex}
 .intro{background:linear-gradient(#0d1d30,var(--bg))}
 .intro .big{font:500 clamp(28px,3.6vw,42px)/1.25 Rajdhani,"Noto Sans KR",sans-serif;max-width:30ch;margin-inline:auto}
 .intro .big b{font-weight:700}
+.hero .sub{margin-top:16px;font:500 clamp(17px,1.9vw,22px)/1.4 Figtree,sans-serif;color:#fffffff0;text-shadow:0 1px 12px #0008}
+[data-lang=ko] .hero .sub{display:none}
 .hero .acro{margin-top:22px;font:500 clamp(15px,1.7vw,20px)/1.5 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffffffe0;text-shadow:0 1px 12px #0008}
 .hero .acro b{color:#f2a070;font-weight:800}
 .hero .acro span{text-transform:none;letter-spacing:.04em;font-style:italic;white-space:nowrap}
@@ -219,7 +222,7 @@ details ol span{color:var(--muted)}
 .panel h3{margin-bottom:6px}
 .list{list-style:none;margin:10px 0 0;padding:0;display:grid}
 .list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;font-size:15px;border-top:1px solid var(--line);padding-block:10px}
-.list li span{color:var(--muted);font-size:13px;white-space:nowrap}
+.list li > span{color:var(--muted);font-size:13px;white-space:nowrap}
 .panel .tags span.hl{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
 .panel .tags span{font-size:14px;padding:6px 12px}
 
@@ -306,7 +309,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
           <circle cx="20" cy="22" r="1.4" fill="#fff"/><circle cx="34" cy="14" r="1" fill="#fff"/><circle cx="86" cy="18" r="1.2" fill="#fff"/>
         </g>
       </svg>
-      <span><b>EARTH LAB</b><small><span class="en">Kangwon National University</span><span class="ko">강원대학교 건설환경공학부</span></small></span>
+      <span><b>EARTH LAB</b><small><span class="en">Kangwon National University<br>(Gangneung Campus)</span><span class="ko">강원대학교 강릉캠퍼스<br>건설환경공학부</span></small></span>
     </a>
     <nav class="topnav" aria-label="Main">
       <a href="#research"><span class="en">Research</span><span class="ko">연구분야</span></a>
@@ -345,10 +348,11 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
       <g><circle cx="92" cy="58" r="14"/><circle class="o" cx="112" cy="84" r="12"/><circle cx="84" cy="24" r="7"/></g>
       <g><circle cx="126" cy="40" r="9"/><circle cx="40" cy="22" r="5"/><circle class="o" cx="12" cy="40" r="7"/></g>
     </svg>
-    <h1><span class="en">Testing, modelling and learning from <b>the ground beneath us</b></span><span class="ko">우리 발밑의 <b>땅</b>을 실험하고, 해석하고, 배웁니다</span></h1>
+    <h1><span class="en">Geotechnical <b>Hazards, Testing &amp; Energy</b></span><span class="ko">실험·해석·데이터로 <b>지반의 거동</b>을 규명합니다</span></h1>
+    <p class="sub en">From laboratory flumes to full-scale mountain gullies</p>
     <p class="acro" aria-label="EARTH: Energy, AI, Resilience, Testing and Hazards in geotechnics"><b>E</b>nergy · <b>A</b>I · <b>R</b>esilience · <b>T</b>esting · <b>H</b>azards <span>in geotechnics</span></p>
   </div>
-  <p class="credit"><span class="en">Drone footage: real-scale debris flow test, Jinbu · National Institute of Forest Science</span><span class="ko">진부 실규모 토석류 실험 드론 영상 · 촬영 국립산림과학원</span></p>
+  <p class="credit"><span class="en">Drone footage: real-scale debris-flow experiment in Jinbu · National Institute of Forest Science</span><span class="ko">진부 실규모 토석류 실험 드론 영상 · 촬영: 국립산림과학원</span></p>
   <a class="scrollcue" href="#intro"><span class="en">Scroll</span><span class="ko">아래로</span> ↓</a>
 </section>
 
@@ -356,18 +360,18 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
 <section class="band intro" id="intro">
   <div class="wrap center">
     <hr class="rule">
-    <p class="big"><span class="en">Here in EARTH Lab, we study how the <b>ground</b> fails, flows, settles and stores energy.</span><span class="ko">EARTH Lab은 <b>지반</b>이 무너지고, 흐르고, 가라앉고, 에너지를 품는 방식을 연구합니다.</span></p>
-    <p class="lead"><span class="en">Every building, bridge, railway and dam rests on the ground, and in Korea's steep, narrow land more of that ground is a slope, a rock mass or soft soil facing extreme rainfall. We combine soil mechanics, laboratory and field testing, monitoring, numerical analysis and AI, from a flume in the lab to the world's largest real-scale debris flow tests in a natural gully. One question keeps pulling us back:</span><span class="ko">모든 건축물, 교량, 철도, 댐은 지반 위에 섭니다. 좁고 험한 우리 국토에서는 극한강우에 노출된 사면, 암반, 연약지반 위의 공사가 늘고 있습니다. 저희는 토질역학, 실내·현장 시험, 계측, 수치해석, AI를 결합하여 실험실 수로부터 자연 계곡의 세계 최대 규모 실규모 토석류 실험까지 수행합니다. 그리고 늘 같은 질문으로 돌아옵니다.</span></p>
-    <p class="q"><span class="en">What really governs a debris flow, and how can we stop one?</span><span class="ko">토석류를 지배하는 것은 무엇이며, 어떻게 막을 수 있을까?</span></p>
+    <p class="big"><span class="en">EARTH Lab investigates slope failure, debris flows, ground deformation, and geothermal energy systems.</span><span class="ko">EARTH Lab은 사면붕괴, 토석류, 지반변형, 지열에너지 시스템을 연구합니다.</span></p>
+    <p class="lead"><span class="en">Korea's mountainous terrain and increasingly extreme rainfall expose slopes, rock masses, and infrastructure to severe geotechnical hazards. We combine soil mechanics, laboratory and field testing, monitoring, numerical modeling, and AI—spanning from element tests and flume experiments to full-scale debris-flow tests in a natural gully.</span><span class="ko">산지가 많고 극한강우가 잦아지는 국내 환경에서는 사면, 암반, 연약지반 위 사회기반시설의 안전 확보가 핵심 과제입니다. 지반재해·에너지 연구실(EARTH Lab)은 토질역학, 실내·현장 시험, 계측, 수치해석, AI를 결합하여 요소시험과 실내 수로부터 자연 계곡의 실규모 토석류 실험까지 폭넓게 수행합니다.</span></p>
+    <p class="q"><span class="en">Our primary focus is understanding debris-flow mechanics and designing effective structural countermeasures.</span><span class="ko">토석류의 유동·침식 메커니즘을 규명하고, 현장에 적용 가능한 방호 대책구조물을 설계하는 것이 핵심 목표입니다.</span></p>
 
-    <h2 class="why"><span class="en">Why <em>EARTH</em>?</span><span class="ko">왜 <em>EARTH</em>인가요?</span></h2>
-    <p class="lead"><span class="en">EARTH stands for <b>Energy, AI, Resilience, Testing &amp; Hazards in geotechnics</b>, the five threads that run through our work on the ground.</span><span class="ko">EARTH는 <b>Energy, AI, Resilience, Testing &amp; Hazards in geotechnics</b>의 머리글자입니다. 지반을 연구하는 저희 연구실의 다섯 갈래를 담았습니다.</span></p>
+    <h2 class="why"><span class="en">What <em>EARTH</em> Stands For</span><span class="ko"><em>EARTH</em> Lab의 핵심 키워드</span></h2>
+    <p class="lead"><span class="en">Five core research pillars in geotechnical engineering.</span><span class="ko">지반공학의 다섯 가지 핵심 축을 중심으로 연구합니다.</span></p>
     <ol class="letters">
-      <li><b>E</b><strong>Energy</strong><span class="en">Geothermal piles and ground heat exchangers</span><span class="ko">에너지 말뚝, 지중 열교환기 등 지열 에너지</span></li>
-      <li><b>A</b><strong>AI</strong><span class="en">Machine learning for prediction and design</span><span class="ko">예측과 설계를 위한 인공지능·머신러닝</span></li>
-      <li><b>R</b><strong>Resilience</strong><span class="en">Barriers and countermeasures that keep communities safe</span><span class="ko">방호시설과 대책으로 지키는 재해 회복력</span></li>
-      <li><b>T</b><strong>Testing</strong><span class="en">From element tests and flumes to real-scale field tests</span><span class="ko">요소시험, 실내 수로부터 실규모 현장실험까지</span></li>
-      <li><b>H</b><strong>Hazards</strong><span class="en">Landslides, debris flows, subsidence and frozen ground</span><span class="ko">산사태, 토석류, 지반침하, 동토 등 지반재해</span></li>
+      <li><b>E</b><strong>Energy</strong><span class="en">Geothermal piles and ground heat exchangers</span><span class="ko">에너지 파일 및 지중열교환기 등 지열에너지</span></li>
+      <li><b>A</b><strong>AI</strong><span class="en">Machine learning for prediction, inversion, and design</span><span class="ko">예측·역해석·설계를 위한 인공지능 및 머신러닝</span></li>
+      <li><b>R</b><strong>Resilience</strong><span class="en">Structural countermeasures protecting communities and infrastructure</span><span class="ko">방호구조물과 대책 공법을 통한 재해 회복력 확보</span></li>
+      <li><b>T</b><strong>Testing</strong><span class="en">Element tests, laboratory flumes, and full-scale field experiments</span><span class="ko">요소시험, 실내 수로부터 실규모 현장실험까지</span></li>
+      <li><b>H</b><strong>Hazards</strong><span class="en">Landslides, debris flows, ground subsidence, and frozen ground</span><span class="ko">산사태, 토석류, 지반침하, 동토 등 지반재해</span></li>
     </ol>
   </div>
 </section>
@@ -375,29 +379,29 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
 <!-- METHODS -->
 <section class="band methods" style="padding-top:0">
   <div class="wrap">
-    <h2><span class="en">A little about our methods…</span><span class="ko">우리가 연구하는 방법</span></h2>
+    <h2><span class="en">Research Approach</span><span class="ko">연구 방법</span></h2>
 
     <div class="m">
       <div class="pic"><img src="images/flume-baffles.jpg" alt="Large flume with an array of cylindrical baffles" loading="lazy"></div>
       <div>
-        <h3><span class="en">We take debris flows from the flume to a real mountain gully</span><span class="ko">토석류를 실험실 수로에서 실제 산 계곡까지 가져갑니다</span></h3>
-        <p><span class="en">Our flume experiments isolate granular and two-phase flows, boulder entrainment and erodible beds under controlled conditions. Our real-scale site in Jinbu, Gangwon Province, then tests what we learn on a natural gully, with drone LiDAR, terrestrial LiDAR and hand-held scanning mapping every cubic metre of erosion and deposition.</span><span class="ko">수로 실험으로 입상류·2상 유동, 거석 연행, 침식성 바닥을 통제된 조건에서 분리해 관찰합니다. 그리고 강원도 진부의 실규모 실험장에서 자연 계곡을 대상으로 검증하며, 드론·지상 LiDAR와 핸드 스캐너로 침식과 퇴적을 정밀하게 측정합니다.</span></p>
+        <h3><span class="en">From Laboratory Flumes to a Natural Gully</span><span class="ko">실내 수로에서 자연 계곡 실규모 검증까지</span></h3>
+        <p><span class="en">Our flume experiments isolate granular and two-phase flows, boulder entrainment, and erodible beds under controlled conditions. Findings are then validated at our full-scale test site in Jinbu, Gangwon Province, where UAV-LiDAR, terrestrial LiDAR, and handheld scanning quantify erosion and deposition volumes.</span><span class="ko">실내 수로 실험으로 입상류·2상 유동, 거석 연행, 침식성 바닥 조건을 통제된 환경에서 분석합니다. 도출된 결과는 강원도 진부의 실규모 실험장에서 자연 계곡을 대상으로 검증하며, 드론·지상 LiDAR와 핸드 스캐너로 침식과 퇴적량을 정밀하게 계측합니다.</span></p>
       </div>
     </div>
 
     <div class="m">
       <div class="pic"><img src="images/field-ringnet.jpg" alt="Flexible ring-net barrier installed across the natural gully at Jinbu" loading="lazy"></div>
       <div>
-        <h3><span class="en">We build and test the barriers that hold the flow back</span><span class="ko">흐름을 붙잡는 방호 구조물을 만들고 시험합니다</span></h3>
-        <p><span class="en">Cylindrical baffles, rigid barriers, flexible ring nets and hybrid systems that combine them: we measure the impact forces they carry and the energy they dissipate, and test 3D-printed ring-net models in the lab before they meet a real flow in the field. Several of these designs are now registered patents.</span><span class="ko">원통형 배플, 강성 방호벽, 유연 링네트, 그리고 이를 결합한 복합 시스템의 충격력과 에너지 소산을 측정합니다. 3D 프린팅 링네트 모델로 실내 실험을 거친 뒤 현장의 실제 토석류로 검증하며, 그중 여러 설계는 특허로 등록되었습니다.</span></p>
+        <h3><span class="en">Debris-Flow Countermeasures and Impact Testing</span><span class="ko">토석류 대책구조물 설계 및 성능 평가</span></h3>
+        <p><span class="en">We evaluate cylindrical baffles, rigid barriers, flexible ring nets, and hybrid systems by measuring impact forces and energy dissipation. Scaled 3D-printed ring-net models are tested in the laboratory prior to full-scale field validation, with several designs registered as patents.</span><span class="ko">원통형 배플, 강성 방호벽, 유연 링네트 및 이를 결합한 복합 방호 시스템의 충격력과 에너지 소산 성능을 계측합니다. 3D 프린팅 링네트 모형으로 실내 검증을 거친 뒤 현장 실규모 실험으로 성능을 확인하며, 다수의 설계가 특허로 등록되었습니다.</span></p>
       </div>
     </div>
 
     <div class="m">
       <div class="pic fig"><img src="images/geo-mesh-ann.jpg" alt="Finite element mesh of a borehole heat exchanger and an artificial neural network diagram" loading="lazy"></div>
       <div>
-        <h3><span class="en">We bring energy and AI into geotechnics</span><span class="ko">지반공학에 에너지와 AI를 더합니다</span></h3>
-        <p><span class="en">The ground is also a heat reservoir. We study shallow geothermal systems and energy piles with multiphysics analysis, and use artificial neural networks to predict ground temperature and invert electrical resistivity tomography, alongside long-standing work on soft-ground consolidation, frozen ground and monitoring.</span><span class="ko">지반은 열을 저장하는 저장고이기도 합니다. 저심도 지열 시스템과 에너지 파일을 다중물리 해석으로 연구하고, 인공신경망으로 지중온도를 예측하고 전기비저항 탐사 결과를 역해석합니다. 연약지반 압밀, 동토, 계측 연구도 꾸준히 이어가고 있습니다.</span></p>
+        <h3><span class="en">Energy Geotechnics and Data-Driven Analysis</span><span class="ko">에너지 지반공학과 데이터 기반 해석</span></h3>
+        <p><span class="en">We analyze shallow geothermal systems and energy piles using multiphysics modeling, and apply artificial neural networks to predict undisturbed ground temperature and invert electrical resistivity tomography data. This work runs alongside ongoing research on soft-ground consolidation, frozen ground, and field monitoring.</span><span class="ko">저심도 지열 시스템과 에너지 파일을 다중물리 해석으로 분석하고, 인공신경망을 활용해 지중온도 예측과 전기비저항 탐사 역해석을 수행합니다. 이와 함께 연약지반 압밀, 동토, 계측관리 연구도 지속적으로 진행하고 있습니다.</span></p>
       </div>
     </div>
 
@@ -405,20 +409,20 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
       <div class="ex">
         <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60,6 A54,54 0 0 0 60,114" stroke="#e2622f" stroke-width="2.5" fill="none"/><path d="M42,80 C52,66 60,56 78,46 M48,88 C60,74 70,66 86,58" stroke="#e2622f" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="76" cy="36" r="5" fill="none" stroke="#e2622f" stroke-width="2.5"/><circle cx="90" cy="48" r="3" fill="#e2622f"/></svg>
         <h3><span class="en">Research</span><span class="ko">연구분야</span></h3>
-        <p><span class="en">Debris flows, mitigation structures, soft and frozen ground, energy geotechnics and AI.</span><span class="ko">토석류, 대책구조물, 연약지반·동토, 에너지 지반공학, AI.</span></p>
-        <a class="btn" href="#research"><span class="en">Our science</span><span class="ko">연구 보기</span></a>
+        <p><span class="en">Debris flows, mitigation structures, soft and frozen ground, energy geotechnics, and AI.</span><span class="ko">토석류, 대책구조물, 연약지반·동토, 에너지 지반공학, AI.</span></p>
+        <a class="btn" href="#research"><span class="en">View Research</span><span class="ko">연구 보기</span></a>
       </div>
       <div class="ex">
         <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60,6 A54,54 0 0 0 60,114" stroke="#e2622f" stroke-width="2.5" fill="none"/><rect x="46" y="34" width="40" height="52" fill="none" stroke="#e2622f" stroke-width="3"/><path d="M54,48 h24 M54,58 h24 M54,68 h16" stroke="#e2622f" stroke-width="3" stroke-linecap="round"/></svg>
         <h3><span class="en">Publications</span><span class="ko">논문</span></h3>
-        <p><span class="en">From Landslides and Engineering Geology to Computers and Geotechnics.</span><span class="ko">Landslides, Engineering Geology, Computers and Geotechnics 등.</span></p>
-        <a class="btn" href="#publications"><span class="en">Our papers</span><span class="ko">논문 보기</span></a>
+        <p><span class="en">Peer-reviewed articles in Landslides, Engineering Geology, Computers and Geotechnics, and more.</span><span class="ko">Landslides, Engineering Geology, Computers and Geotechnics 등.</span></p>
+        <a class="btn" href="#publications"><span class="en">View Papers</span><span class="ko">논문 보기</span></a>
       </div>
       <div class="ex">
         <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60,6 A54,54 0 0 0 60,114" stroke="#e2622f" stroke-width="2.5" fill="none"/><circle cx="58" cy="50" r="10" fill="none" stroke="#e2622f" stroke-width="3"/><circle cx="84" cy="54" r="8" fill="none" stroke="#e2622f" stroke-width="3"/><path d="M40,88 c2,-16 34,-16 36,0 M74,86 c2,-12 22,-12 24,0" stroke="#e2622f" stroke-width="3" fill="none"/></svg>
-        <h3><span class="en">Meet our team</span><span class="ko">구성원</span></h3>
-        <p><span class="en">Professors, researchers and students from Korea and abroad, studying the ground together.</span><span class="ko">국내외 연구교수, 연구원, 학생들이 함께 지반을 연구합니다.</span></p>
-        <a class="btn" href="#people"><span class="en">Our lab</span><span class="ko">구성원 보기</span></a>
+        <h3><span class="en">People</span><span class="ko">구성원</span></h3>
+        <p><span class="en">Faculty, researchers, and graduate students working together on geotechnical challenges.</span><span class="ko">국내외 연구교수, 연구원, 학생들이 함께 지반을 연구합니다.</span></p>
+        <a class="btn" href="#people"><span class="en">Meet the Team</span><span class="ko">구성원 보기</span></a>
       </div>
     </div>
   </div>
@@ -428,10 +432,10 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
 <section class="band video" id="video">
   <div class="wrap grid">
     <div>
-      <p class="k"><span class="en">Watch</span><span class="ko">영상</span></p>
-      <h2><span class="en">Debris flow meets barrier, in a real mountain gully</span><span class="ko">실제 산 계곡에서 토석류가 방호벽을 만나는 순간</span></h2>
-      <p class="d"><span class="en">Joint research with Geobrugg on flexible barrier systems for debris flow mitigation.</span><span class="ko">토석류 저감을 위한 유연 방호벽 시스템에 관한 Geobrugg와의 공동연구 영상입니다.</span></p>
-      <a class="yt" href="https://www.youtube.com/watch?v=oPEbpvr_jCI"><span class="en">Open on YouTube ↗</span><span class="ko">유튜브에서 보기 ↗</span></a>
+      <p class="k"><span class="en">Field Video</span><span class="ko">현장 영상</span></p>
+      <h2><span class="en">Full-Scale Debris-Flow Barrier Test</span><span class="ko">자연 계곡 실규모 토석류 방호벽 실험</span></h2>
+      <p class="d"><span class="en">Joint field experiment with Geobrugg evaluating flexible barrier systems for debris-flow mitigation.</span><span class="ko">토석류 저감을 위한 유연 방호벽 시스템의 성능 검증을 위해 Geobrugg와 수행한 공동 현장실험 영상입니다.</span></p>
+      <a class="yt" href="https://www.youtube.com/watch?v=oPEbpvr_jCI"><span class="en">Watch on YouTube ↗</span><span class="ko">유튜브에서 보기 ↗</span></a>
     </div>
     <div class="frame">
       <iframe src="https://www.youtube-nocookie.com/embed/oPEbpvr_jCI?rel=0" title="EARTH Lab and Geobrugg joint research video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
@@ -458,29 +462,29 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
       <div class="area core">
         <div>
           <p class="k"><span class="en">Core research</span><span class="ko">핵심 연구</span></p>
-          <h3><span class="en">Landslides, debris flows and mitigation structures</span><span class="ko">산사태·토석류와 대책구조물</span></h3>
+          <h3><span class="en">Landslides, Debris Flows, and Mitigation Structures</span><span class="ko">산사태·토석류 및 대책구조물</span></h3>
           <div class="tags"><span>debris flow</span><span>baffles</span><span>flexible barrier</span><span>impact force</span><span>real-scale test</span></div>
         </div>
         <ul>
-          <li><span class="en">Flume experiments on granular and two-phase flows, boulder entrainment and erodible beds</span><span class="ko">입상류·2상 유동, 거석 연행, 침식성 바닥에 대한 수로 실험</span></li>
-          <li><span class="en">Cylindrical baffles, rigid and flexible barriers, and hybrid baffle–flexible barrier systems</span><span class="ko">원통형 배플, 강성·유연 방호벽, 배플–유연 방호벽 복합 시스템</span></li>
-          <li><span class="en">Impact force and energy dissipation, with multiscale numerical modelling</span><span class="ko">충격력과 에너지 소산, 멀티스케일 수치해석</span></li>
-          <li><span class="en">Debris flow damage database and regional risk assessment</span><span class="ko">토석류 피해 DB 구축과 지역 단위 위험도 평가</span></li>
+          <li><span class="en">Flume experiments on granular and two-phase flows, boulder entrainment, and erodible beds</span><span class="ko">입상류·2상 유동, 거석 연행 및 침식성 바닥에 대한 실내 수로 실험</span></li>
+          <li><span class="en">Cylindrical baffles, rigid and flexible barriers, and hybrid baffle–flexible barrier systems</span><span class="ko">원통형 배플, 강성·유연 방호벽 및 배플–유연 방호벽 복합 시스템 연구</span></li>
+          <li><span class="en">Impact force and energy dissipation analysis via multiscale numerical modeling</span><span class="ko">충격력 및 에너지 소산 평가와 멀티스케일 수치해석</span></li>
+          <li><span class="en">Debris-flow damage databases and regional quantitative risk assessment</span><span class="ko">토석류 피해 DB 구축 및 지역 단위 정량적 위험도 평가</span></li>
         </ul>
       </div>
-      <div class="area"><h3><span class="en">Energy geotechnics</span><span class="ko">에너지 지반공학</span></h3><p><span class="en">Shallow geothermal systems and energy piles: ground–heat exchanger interaction, long-term ground temperature and installation spacing, with multiphysics analysis.</span><span class="ko">저심도 지열 시스템과 에너지 파일: 지중열교환기–지반 상호작용, 장기 지반 온도변화, 설치간격을 다중물리 해석으로 연구합니다.</span></p></div>
-      <div class="area"><h3><span class="en">AI and data-driven geotechnics</span><span class="ko">AI·데이터 기반 지반공학</span></h3><p><span class="en">Neural networks for ground temperature prediction and resistivity tomography inversion, and GIS-based risk analysis of mountain infrastructure.</span><span class="ko">인공신경망 기반 지중온도 예측과 전기비저항 탐사 역해석, GIS 기반 산지 시설물 위험도 분석.</span></p></div>
-      <div class="area"><h3><span class="en">Soft ground</span><span class="ko">연약지반</span></h3><p><span class="en">Theoretical and numerical analysis of soft ground, and consolidation under various drainage conditions with Rowe cell and CRS tests.</span><span class="ko">이론·수치적 연구를 통한 연약지반 거동 분석, Rowe cell과 CRS 압밀시험을 이용한 배수조건별 압밀거동 분석.</span></p></div>
-      <div class="area"><h3><span class="en">Geotechnical investigation</span><span class="ko">지반조사</span></h3><p><span class="en">Developing advanced site investigation equipment, and characterising ground properties through field and laboratory tests.</span><span class="ko">첨단 지반조사 장비 개발, 현장·실내 시험을 통한 지반 특성과 물성치 분석.</span></p></div>
-      <div class="area"><h3><span class="en">Frozen ground engineering</span><span class="ko">동토공학</span></h3><p><span class="en">Ground behaviour under temperature change and the properties of frozen soil, including frost damage in road tunnels.</span><span class="ko">온도변화에 따른 지반 거동과 동토의 특성, 도로터널 동결피해 연구.</span></p></div>
-      <div class="area"><h3><span class="en">Monitoring and smart construction</span><span class="ko">정보화시공(계측관리)</span></h3><p><span class="en">Field instrumentation, and evaluating and predicting ground behaviour from monitoring data.</span><span class="ko">현장 계측과 계측 데이터를 이용한 거동 평가 및 예측.</span></p></div>
+      <div class="area"><h3><span class="en">Energy Geotechnics</span><span class="ko">에너지 지반공학</span></h3><p><span class="en">Multiphysics analysis of shallow geothermal systems and energy piles, focusing on ground–heat exchanger interaction, long-term thermal behavior, and borehole spacing.</span><span class="ko">저심도 지열 시스템과 에너지 파일의 지중열교환기–지반 상호작용, 장기 지반 온도 변화, 설치간격을 다중물리 해석으로 연구합니다.</span></p></div>
+      <div class="area"><h3><span class="en">AI &amp; Data-Driven Geotechnics</span><span class="ko">AI·데이터 기반 지반공학</span></h3><p><span class="en">Artificial neural networks for ground temperature prediction and electrical resistivity tomography inversion, alongside GIS-based risk assessment of mountainous infrastructure.</span><span class="ko">인공신경망 기반 지중온도 예측 및 전기비저항 탐사 역해석, GIS 기반 산지 시설물 위험도 평가를 수행합니다.</span></p></div>
+      <div class="area"><h3><span class="en">Soft Ground</span><span class="ko">연약지반</span></h3><p><span class="en">Theoretical and numerical analysis of soft ground behavior, and consolidation testing under varied drainage conditions using Rowe cell and CRS apparatus.</span><span class="ko">이론·수치해석을 통한 연약지반 거동 분석과 Rowe cell 및 CRS 시험을 이용한 배수조건별 압밀거동을 연구합니다.</span></p></div>
+      <div class="area"><h3><span class="en">Geotechnical Investigation</span><span class="ko">지반조사</span></h3><p><span class="en">Development of site investigation equipment and characterization of soil and rock properties through field and laboratory testing.</span><span class="ko">지반조사 장비 개발과 현장·실내 시험을 통한 지반 물성치 규명을 수행합니다.</span></p></div>
+      <div class="area"><h3><span class="en">Frozen Ground Engineering</span><span class="ko">동토공학</span></h3><p><span class="en">Thermo-mechanical behavior of frozen soils under temperature variation, including frost-heave mechanisms and frost damage in road tunnels.</span><span class="ko">온도 변화에 따른 동토의 역학적 거동과 동상 특성, 한랭지역 도로터널의 동결피해를 연구합니다.</span></p></div>
+      <div class="area"><h3><span class="en">Monitoring &amp; Smart Construction</span><span class="ko">정보화시공(계측관리)</span></h3><p><span class="en">Field instrumentation and data-driven evaluation and prediction of ground and structural behavior.</span><span class="ko">현장 계측 시스템 운영과 계측 데이터를 활용한 지반·구조물 거동 평가 및 예측을 수행합니다.</span></p></div>
     </div>
 
     <div class="spot">
       <div class="spot-txt">
         <p class="k"><span class="en">Research spotlight · AI</span><span class="ko">연구 하이라이트 · AI</span></p>
-        <h3><span class="en">Seeing grout underground with resistivity and a neural network</span><span class="ko">전기비저항과 인공신경망으로 땅속 그라우트 형상 확인하기</span></h3>
-        <p><span class="en">Grouting is buried and cannot be inspected directly. We measure cross-hole electrical resistivity tomography (ERT) around a grouted bulb and invert the data with a feed-forward back-propagation neural network (FBNN) that maps apparent resistivity and position to true resistivity. In laboratory tests with conductive grout, the FBNN error was about 15–18% lower than conventional inversion.</span><span class="ko">그라우팅은 땅속에 묻혀 있어 직접 확인하기 어렵습니다. 그라우트 구근 주변에서 시추공 간 전기비저항 토모그래피(ERT)를 측정하고, 겉보기 비저항과 위치로부터 실제 비저항을 추정하는 순전파-역전파 신경망(FBNN)으로 역해석합니다. 전도성 그라우트 실내시험에서 FBNN의 오차는 기존 역해석보다 약 15–18% 작았습니다.</span></p>
+        <h3><span class="en">Subsurface Grout Imaging via ERT and Neural Networks</span><span class="ko">전기비저항과 인공신경망을 활용한 지중 그라우트 형상 추정</span></h3>
+        <p><span class="en">Because grouted zones are buried underground, direct inspection is impractical. We acquire cross-hole electrical resistivity tomography (ERT) data around grouted bulbs and perform inversion using a feed-forward back-propagation neural network (FBNN) that maps apparent resistivity and coordinates to true resistivity. In laboratory tests with conductive grout, the FBNN reduced inversion error by 15–18% compared with conventional methods.</span><span class="ko">그라우팅은 지중에 시공되므로 시공 형상을 직접 확인하기 어렵습니다. 시추공 간 전기비저항 토모그래피(ERT)로 그라우트 구근 주변을 계측하고, 겉보기 비저항과 위치 정보를 입력해 실제 비저항을 추정하는 순전파-역전파 신경망(FBNN)으로 역해석했습니다. 전도성 그라우트 실내시험 결과, FBNN은 기존 역해석 기법 대비 오차를 약 15–18% 줄였습니다.</span></p>
         <p class="src">K.T. Chhun, S.I. Woo, C.-Y. Yune · <i>Science Progress</i> 105(1), 2022 · <a href="https://doi.org/10.1177/00368504221075465">DOI</a> · CC BY-NC</p>
       </div>
       <div class="spot-figs">
@@ -496,12 +500,12 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
   <div class="wrap">
     <h2><span class="en">Inside our research</span><span class="ko">연구 현장</span></h2>
     <div class="gal">
-      <figure><div class="ph"><img src="images/flume-ringnet-baffles.jpg" alt="Flume with cylindrical baffles and a flexible ring-net barrier" loading="lazy"></div><figcaption><b><span class="en">Flume tests</span><span class="ko">수로 실험</span></b><span class="en">Cylindrical baffles and a flexible barrier in the laboratory flume</span><span class="ko">실내 수로에 설치한 원통형 배플과 유연 방호벽</span></figcaption></figure>
-      <figure><div class="ph"><img src="images/flume-highspeed.jpg" alt="High-speed camera frame of debris striking baffles in the flume" loading="lazy"></div><figcaption><b><span class="en">High-speed imaging</span><span class="ko">고속 카메라 촬영</span></b><span class="en">Debris striking the baffles, captured frame by frame</span><span class="ko">토석류가 배플에 충돌하는 순간을 고속 촬영</span></figcaption></figure>
-      <figure><div class="ph"><img src="images/sim-baffles.jpg" alt="Numerical simulation of debris flow through baffles in a flume" loading="lazy"></div><figcaption><b><span class="en">Debris flow simulation</span><span class="ko">토석류 해석</span></b><span class="en">Coupled SPH–FEM model of flow through baffles and a barrier</span><span class="ko">SPH–FEM 연계 해석으로 본 배플·방호벽 통과 흐름</span></figcaption></figure>
-      <figure><div class="ph"><img src="images/field-baffles-ringnet.jpg" alt="Baffles and a flexible ring-net barrier in the Jinbu gully" loading="lazy"></div><figcaption><b><span class="en">Hybrid barrier at real scale</span><span class="ko">실규모 복합 방호 시스템</span></b><span class="en">Baffle arrays upstream of a flexible barrier in the Jinbu gully</span><span class="ko">진부 계곡에 설치한 배플 열과 유연 방호벽</span></figcaption></figure>
-      <figure><div class="ph"><img src="images/solar-debrisflow-sim.jpg" alt="Simulated debris flow depth map around a mountain solar plant" loading="lazy"></div><figcaption><b><span class="en">Solar plant risk</span><span class="ko">산지 태양광 위험도</span></b><span class="en">Simulated debris flow depth around a mountain solar plant</span><span class="ko">산지 태양광 시설 주변 토석류 흐름 깊이 해석</span></figcaption></figure>
-      <figure><div class="ph"><img class="c" src="images/solar-gangwon-map.jpg" alt="Map of solar plant locations and counts across Gangwon Province" loading="lazy"></div><figcaption><b><span class="en">Regional mapping</span><span class="ko">지역 단위 분석</span></b><span class="en">Solar plants in mountainous Gangwon Province, mapped by county</span><span class="ko">강원도 시·군별 산지 태양광 시설 분포</span></figcaption></figure>
+      <figure><div class="ph"><img src="images/flume-ringnet-baffles.jpg" alt="Flume with cylindrical baffles and a flexible ring-net barrier" loading="lazy"></div><figcaption><b><span class="en">Flume tests</span><span class="ko">수로 실험</span></b><span class="en">Cylindrical baffles and a flexible barrier installed in the laboratory flume</span><span class="ko">실내 수로에 설치된 원통형 배플과 유연 방호벽</span></figcaption></figure>
+      <figure><div class="ph"><img src="images/flume-highspeed.jpg" alt="High-speed camera frame of debris striking baffles in the flume" loading="lazy"></div><figcaption><b><span class="en">High-speed imaging</span><span class="ko">고속 카메라 촬영</span></b><span class="en">Frame-by-frame capture of debris flow impacting cylindrical baffles</span><span class="ko">토석류가 원통형 배플에 충돌하는 순간의 고속 촬영 영상</span></figcaption></figure>
+      <figure><div class="ph"><img src="images/sim-baffles.jpg" alt="Numerical simulation of debris flow through baffles in a flume" loading="lazy"></div><figcaption><b><span class="en">Debris-flow simulation</span><span class="ko">토석류 수치해석</span></b><span class="en">Coupled SPH–FEM simulation of debris flow through baffles and a barrier</span><span class="ko">배플과 방호벽을 통과하는 토석류의 SPH–FEM 연계 해석</span></figcaption></figure>
+      <figure><div class="ph"><img src="images/field-baffles-ringnet.jpg" alt="Baffles and a flexible ring-net barrier in the Jinbu gully" loading="lazy"></div><figcaption><b><span class="en">Full-scale hybrid barrier</span><span class="ko">실규모 복합 방호 시스템</span></b><span class="en">Baffle arrays installed upstream of a flexible barrier in the Jinbu gully</span><span class="ko">진부 계곡에 설치된 배플 열과 유연 방호벽</span></figcaption></figure>
+      <figure><div class="ph"><img src="images/solar-debrisflow-sim.jpg" alt="Simulated debris flow depth map around a mountain solar plant" loading="lazy"></div><figcaption><b><span class="en">Solar plant hazard modeling</span><span class="ko">산지 태양광 위험도 해석</span></b><span class="en">Simulated debris-flow depth around a mountainous solar power facility</span><span class="ko">산지 태양광 발전시설 주변 토석류 유동심 해석 결과</span></figcaption></figure>
+      <figure><div class="ph"><img class="c" src="images/solar-gangwon-map.jpg" alt="Map of solar plant locations and counts across Gangwon Province" loading="lazy"></div><figcaption><b><span class="en">Regional mapping</span><span class="ko">지역 단위 분석</span></b><span class="en">Spatial distribution of mountainous solar facilities across Gangwon Province</span><span class="ko">강원도 시·군별 산지 태양광 시설 분포 현황</span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -512,15 +516,15 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
   <p class="cap"><span class="en">Drone view of the Jinbu real-scale test site</span><span class="ko">진부 실규모 실험장 드론 사진</span></p>
   <div class="wrap">
     <div>
-      <p class="huge"><span class="en">Real scale</span><span class="ko">실규모</span></p>
-      <h2 style="margin-top:14px"><span class="en">A natural gully turned into an open-air laboratory</span><span class="ko">자연 계곡을 야외 실험실로</span></h2>
+      <p class="huge"><span class="en">Full-Scale Testing</span><span class="ko">실규모 실험</span></p>
+      <h2 style="margin-top:14px"><span class="en">Jinbu Natural Gully Test Facility</span><span class="ko">진부 자연 계곡 실규모 실험장</span></h2>
     </div>
     <div>
-      <p><span class="en">At our field site in Jinbu, Gangwon Province, we release debris flows down a natural gully at the world's largest scale for such experiments, and measure how they erode, entrain, deposit and load the structures in their path.</span><span class="ko">강원도 진부 실험장에서 자연 계곡에 세계 최대 규모의 실규모 토석류를 흘려보내고, 침식·연행·퇴적 과정과 경로상의 구조물에 작용하는 하중을 측정합니다.</span></p>
+      <p><span class="en">At our field test facility in Jinbu, Gangwon Province, we conduct full-scale debris-flow experiments in a natural gully to measure erosion, entrainment, deposition, and dynamic loads on countermeasure structures.</span><span class="ko">강원도 진부 자연 계곡 실험장에서 실규모 토석류 실험을 수행하며, 유동 과정의 침식·연행·퇴적 특성과 대책구조물에 작용하는 동적 하중을 계측합니다.</span></p>
       <ul>
-        <li><span class="en">Hybrid baffle–flexible barrier systems tested at full scale</span><span class="ko">배플–유연 방호벽 복합 시스템의 실규모 검증</span></li>
-        <li><span class="en">Deposition mapped by drone LiDAR, terrestrial LiDAR and hand-held scanning</span><span class="ko">드론·지상 LiDAR와 핸드 스캐너로 퇴적 분포 측정</span></li>
-        <li><span class="en">Links between in-situ soil strength (DCPT) and erosion</span><span class="ko">현장 지반강도(DCPT)와 침식의 관계 규명</span></li>
+        <li><span class="en">Full-scale testing of hybrid baffle–flexible barrier systems</span><span class="ko">배플–유연 방호벽 복합 시스템의 실규모 성능 검증</span></li>
+        <li><span class="en">Topographic change mapping via UAV-LiDAR, terrestrial LiDAR, and handheld scanning</span><span class="ko">드론·지상 LiDAR 및 핸드 스캐너 기반 지형 변화·퇴적량 계측</span></li>
+        <li><span class="en">Correlation analysis between in-situ soil strength (DCPT) and bed erosion</span><span class="ko">현장 지반강도(DCPT)와 하상 침식 특성의 상관관계 규명</span></li>
       </ul>
       <p class="src"><span class="en">National Research Foundation of Korea, 2023–2028</span><span class="ko">한국연구재단, 2023–2028</span></p>
     </div>
@@ -679,11 +683,11 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
       <div>
         <p class="k"><span class="en">For students</span><span class="ko">학생 여러분께</span></p>
         <h2><span class="en">Office hours</span><span class="ko">오피스 아워</span></h2>
-        <p class="lead"><span class="en">Any student is welcome: questions about a course, research, graduate school or careers. Pick a free slot, enter your name and come by.</span><span class="ko">수업, 연구, 대학원 진학, 진로 등 어떤 내용이든 학생 누구나 환영합니다. 빈 시간을 골라 이름만 적고 찾아오세요.</span></p>
+        <p class="lead"><span class="en">Open to all students for questions on coursework, research, graduate studies, or career planning. Select an available slot and book online.</span><span class="ko">수업, 연구, 대학원 진학, 진로 등 어떤 주제든 편하게 상담할 수 있습니다. 아래 예약 링크에서 비어 있는 시간을 선택해 신청하세요.</span></p>
         <ol class="steps">
-          <li><span class="en">Choose a free time slot</span><span class="ko">비어 있는 시간 선택</span></li>
-          <li><span class="en">Enter your name (and email for the confirmation)</span><span class="ko">이름 입력 (확인 메일을 받을 이메일 포함)</span></li>
-          <li><span class="en">Come to Room 212, Engineering Building 1 at that time</span><span class="ko">예약한 시간에 공학1호관 212호로 방문</span></li>
+          <li><span class="en">Select an available time slot</span><span class="ko">비어 있는 시간 선택</span></li>
+          <li><span class="en">Enter your name and email address for confirmation</span><span class="ko">이름과 확인 메일을 받을 이메일 입력</span></li>
+          <li><span class="en">Visit Room 212, Engineering Building 1 (Gangneung Campus) at the scheduled time</span><span class="ko">예약 시간에 공학1호관 212호(강릉캠퍼스) 방문</span></li>
         </ol>
         <a class="btn" id="bookbtn" href="#office-hours" aria-disabled="true"><span class="en">Book a slot</span><span class="ko">예약하기</span></a>
         <p class="note" id="booknote"><span class="en">Online booking opens at the start of the semester.</span><span class="ko">온라인 예약은 학기 시작과 함께 열립니다.</span></p>
@@ -691,7 +695,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
       <ul class="days">
         <li><b><span class="en">Tuesday</span><span class="ko">화요일</span></b><time>16:00 – 18:00</time></li>
         <li><b><span class="en">Thursday</span><span class="ko">목요일</span></b><time>16:00 – 18:00</time></li>
-        <li class="where"><span class="en">30-minute slots · Room 212, Engineering Building 1 · Korea time (KST)</span><span class="ko">30분 단위 · 공학1호관 212호 · 한국 시간 기준</span></li>
+        <li class="where"><span class="en">30-minute slots · Room 212, Engineering Building 1, Gangneung Campus · KST</span><span class="ko">30분 단위 · 강릉캠퍼스 공학1호관 212호 · 한국 시간 기준</span></li>
       </ul>
     </div>
   </div>
@@ -700,18 +704,18 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
 <!-- JOIN -->
 <section class="band join" id="join">
   <div class="wrap">
-    <h2><span class="en">Join EARTH Lab</span><span class="ko">EARTH Lab과 함께하세요</span></h2>
-    <p><span class="en">We welcome prospective graduate students, postdocs and visiting researchers interested in debris flows, experimental geomechanics, energy geotechnics and AI for the ground. Send a short CV and your research interests.</span><span class="ko">토석류, 실험 지반역학, 에너지 지반공학, 지반 AI에 관심 있는 대학원 진학 희망자, 박사후연구원, 방문연구자를 환영합니다. 간단한 이력서와 관심 연구 분야를 보내 주세요.</span></p>
-    <a class="btn" href="mailto:yune@kangwon.ac.kr"><span class="en">Get in touch</span><span class="ko">연락하기</span></a>
+    <h2><span class="en">Join EARTH Lab</span><span class="ko">연구실 지원 안내</span></h2>
+    <p><span class="en">We welcome prospective Ph.D. and integrated M.S.–Ph.D. students, postdoctoral researchers, and visiting scholars interested in debris flows, experimental geomechanics, energy geotechnics, and AI applications in geotechnics. Applicants eligible for the Global Korea Scholarship (GKS) or NRF Brain Pool program are especially encouraged to reach out. Please email a brief CV and a summary of your research interests.</span><span class="ko">토석류, 실험 지반역학, 에너지 지반공학, 지반 AI 분야에 관심 있는 박사과정·석박사통합과정 지원자, 박사후연구원, 방문연구자를 환영합니다. GKS(정부초청장학생) 및 Brain Pool 지원자도 적극 환영합니다. 간단한 이력서(CV)와 관심 연구 분야를 이메일로 보내주시기 바랍니다.</span></p>
+    <a class="btn" href="mailto:yune@kangwon.ac.kr"><span class="en">Contact Us</span><span class="ko">지원 문의</span></a>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <div>
-      <h3><span class="en">EARTH Lab at Kangwon National University</span><span class="ko">강원대학교 지반재해·에너지 연구실</span></h3>
+      <h3><span class="en">EARTH Lab, Kangwon National University</span><span class="ko">강원대학교 지반재해·에너지 연구실 (EARTH Lab)</span></h3>
       <dl>
-        <div><dt><span class="en">Department</span><span class="ko">소속</span></dt><dd><span class="en">School of Civil and Environmental Engineering, Kangwon National University</span><span class="ko">강원대학교 건설환경공학부</span></dd></div>
+        <div><dt><span class="en">Department</span><span class="ko">소속</span></dt><dd><span class="en">School of Civil and Environmental Engineering, Kangwon National University (Gangneung Campus)</span><span class="ko">강원대학교 강릉캠퍼스 건설환경공학부</span></dd></div>
         <div><dt><span class="en">Email</span><span class="ko">이메일</span></dt><dd><a href="mailto:yune@kangwon.ac.kr">yune@kangwon.ac.kr</a></dd></div>
         <div><dt><span class="en">Phone</span><span class="ko">전화</span></dt><dd><a href="tel:+82336402423">+82 33-640-2423</a></dd></div>
         <div><dt><span class="en">Field site</span><span class="ko">실험장</span></dt><dd><span class="en">Jinbu, Gangwon Province</span><span class="ko">강원도 진부</span></dd></div>
@@ -729,7 +733,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
       <a href="#people"><span class="en">People</span><span class="ko">구성원</span></a>
       <a href="#join"><span class="en">Join the lab</span><span class="ko">함께하기</span></a>
     </nav>
-    <p class="copy">© 2026 EARTH Lab · <span class="en">Energy, AI, Resilience, Testing &amp; Hazards in geotechnics</span><span class="ko">지반재해·에너지 연구실</span></p>
+    <p class="copy">© 2026 EARTH Lab · <span class="en">Energy, AI, Resilience, Testing &amp; Hazards in Geotechnics</span><span class="ko">강원대학교 지반재해·에너지 연구실</span></p>
   </div>
 </footer>
 
