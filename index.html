@@ -250,6 +250,27 @@ th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line);vert
 th{font-size:13px;color:var(--muted);font-weight:600}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;color:var(--muted)}.stack td:empty{display:none}}
 
+/* news links + featured experiment */
+.card-n .more{display:inline-block;margin-top:8px;color:var(--accent);font-size:14px;font-weight:600;text-decoration:none}
+.card-n .more:hover{text-decoration:underline}
+.feat{margin-top:clamp(40px,5vw,64px);background:var(--card);padding:clamp(24px,3.5vw,44px);border-radius:2px;border-top:3px solid var(--accent)}
+.feat .k{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.feat h3{font-size:clamp(26px,2.8vw,34px);margin-bottom:14px}
+.feat p{color:var(--muted)}
+.feat-head p:last-child{max-width:75ch}
+.feat-pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0}
+.feat-pics figure{margin:0}
+.feat-pics img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:2px}
+.feat-pics figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.feat-body{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(24px,4vw,48px);align-items:start}
+.feat-body p + p{margin-top:12px}
+.facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.facts li{background:#0f2036;padding:16px 14px}
+.facts b{display:block;font:700 clamp(24px,2.4vw,30px)/1.1 Rajdhani,sans-serif;color:#f2a070}
+.facts span{font-size:14px;color:var(--muted)}
+.feat .links a{color:var(--accent);font-weight:600}
+@media(max-width:900px){.feat-pics{grid-template-columns:repeat(2,minmax(0,1fr))}.feat-body{grid-template-columns:minmax(0,1fr)}}
+
 /* research spotlight */
 .spot{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(28px,4vw,56px);align-items:start;background:var(--card);padding:clamp(24px,3.5vw,44px);border-radius:2px}
 .spot .k{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
@@ -456,6 +477,33 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
       <div class="arrows"><button type="button" id="prev" aria-label="Previous">‹</button><button type="button" id="next" aria-label="Next">›</button></div>
     </div>
     <div class="track" id="track"></div>
+
+    <article class="feat" id="gb2026">
+      <div class="feat-head">
+        <p class="k"><time datetime="2026-10-14"><span class="en">14 October 2026</span><span class="ko">2026년 10월 14일</span></time> · <span class="en">Jinbu full-scale test site</span><span class="ko">진부 실규모 실험장</span></p>
+        <h3><span class="en">Full-scale debris-flow barrier test with Geobrugg and NGI</span><span class="ko">Geobrugg·NGI와 실규모 토석류 방재시설 성능평가 실험 성공</span></h3>
+        <p><span class="en">Together with Geobrugg (Switzerland) and the Norwegian Geotechnical Institute (NGI), we reproduced a full-scale debris flow in the natural gully at our Jinbu facility and evaluated the energy reduction and protective performance of two flexible barriers installed in series.</span><span class="ko">스위스 방재 전문기업 Geobrugg, 노르웨이 지반공학연구소(NGI)와 함께 진부 실험장의 자연계곡에서 실규모 토석류를 재현하고, 계곡부에 연속 설치한 두 개의 유연성 방호시설(Flexible barrier)의 에너지 저감 효과와 방재성능을 평가했습니다.</span></p>
+      </div>
+      <div class="feat-pics">
+        <figure><img src="images/gb2026-barrier1-before.jpg" alt="First flexible barrier in the gully before the debris flow" loading="lazy"><figcaption><span class="en">1st barrier · before</span><span class="ko">1차 방호시설 · 실험 전</span></figcaption></figure>
+        <figure><img src="images/gb2026-barrier1-impact.jpg" alt="Debris flow striking the first flexible barrier" loading="lazy"><figcaption><span class="en">1st barrier · impact</span><span class="ko">1차 방호시설 · 충돌</span></figcaption></figure>
+        <figure><img src="images/gb2026-barrier2-before.jpg" alt="Second flexible barrier further down the gully before the debris flow" loading="lazy"><figcaption><span class="en">2nd barrier · before</span><span class="ko">2차 방호시설 · 실험 전</span></figcaption></figure>
+        <figure><img src="images/gb2026-barrier2-impact.jpg" alt="Debris flow reaching the second flexible barrier" loading="lazy"><figcaption><span class="en">2nd barrier · impact</span><span class="ko">2차 방호시설 · 충돌</span></figcaption></figure>
+      </div>
+      <div class="feat-body">
+        <ul class="facts">
+          <li><b>824 m</b><span class="en">natural gully</span><span class="ko">자연계곡 길이</span></li>
+          <li><b>600 m³</b><span class="en">release tank capacity</span><span class="ko">발생시설 용량</span></li>
+          <li><b>250 + 200 m³</b><span class="en">soil + water released</span><span class="ko">토사 + 물</span></li>
+          <li><b>89</b><span class="en">seismic sensors (NGI)</span><span class="ko">지진파 센서 (NGI)</span></li>
+        </ul>
+        <div>
+          <p><span class="en">Flow velocity, flow depth and impact forces were measured with high-speed cameras, drones, ultrasonic sensors and load cells, and LiDAR surveys before and after the test captured erosion and deposition in the gully. NGI installed 89 seismic sensors along the channel to record the ground vibration generated as the flow travelled and struck the barriers.</span><span class="ko">고속카메라, 드론, 초음파 센서, 하중 센서로 토석류의 흐름속도·흐름깊이·충격력을 측정하고, 실험 전·후 LiDAR 측량으로 계곡부 침식·퇴적 분석용 지형자료를 확보했습니다. NGI는 실험수로 주변에 지진파 계측 센서 89개를 설치해 토석류 이동과 구조물 충돌 과정에서 발생하는 지반진동을 측정했습니다.</span></p>
+          <p><span class="en">Next, we will use the data to clarify debris-flow dynamics and impact mechanisms and to quantify the energy reduction of multi-stage barriers.</span><span class="ko">향후 확보된 자료로 토석류의 유동·충격 메커니즘을 규명하고 다단 방호시설의 에너지 저감 효과를 분석할 계획입니다.</span></p>
+          <p class="links"><a href="https://www.ngi.no/en/news/studying-natural-hazard-experiment-at-full-scale-in-south-korea/" target="_blank" rel="noopener"><span class="en">NGI news: Studying natural hazard experiment at full scale in South Korea ↗</span><span class="ko">NGI 기사: Studying natural hazard experiment at full scale in South Korea ↗</span></a></p>
+        </div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -763,6 +811,8 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
 
   const bgs = ['linear-gradient(150deg,#b8512b,#6b3346)','linear-gradient(150deg,#1f4d7a,#132a45)','linear-gradient(150deg,#6b3346,#1c2747)','linear-gradient(150deg,#8a6a45,#3a2418)'];
   const news = [
+    ['Dec 2026','img:images/gb2026-barrier2-impact.jpg','Our joint experiment featured by NGI','NGI, 공동 실규모 실험 소개','The Norwegian Geotechnical Institute published a news story on the October full-scale debris-flow experiment in Jinbu and its seismic monitoring.','노르웨이 지반공학연구소(NGI)가 10월 진부 실규모 토석류 실험과 지진파 계측 내용을 공식 홈페이지에 소개했습니다.','https://www.ngi.no/en/news/studying-natural-hazard-experiment-at-full-scale-in-south-korea/'],
+    ['Oct 2026','img:images/gb2026-release-drone.jpg','Full-scale barrier test with Geobrugg and NGI','Geobrugg·NGI와 실규모 방호시설 실험 성공','On 14 October we released about 450 m³ of soil and water down the Jinbu gully to test two flexible barriers in series.','10월 14일 진부 실험장에서 토사·물 약 450 m³로 토석류를 발생시켜 연속 설치한 유연 방호시설 2기의 성능을 평가했습니다.','#gb2026'],
     ['2026','img:images/field-baffles-ringnet.jpg','New paper in Engineering Geology','Engineering Geology 신규 논문','Our real-scale study of a hybrid baffle–flexible barrier system in a natural gully is now published.','자연 계곡에서 배플–유연 방호벽 복합 시스템을 실규모로 검증한 연구가 게재되었습니다.'],
     ['2025','img:images/sim-baffles.jpg','Three papers across three journals','세 저널에 논문 세 편 게재','Impact forces on cylindrical barriers (Computers and Geotechnics), boulder-laden flows (Engineering Geology) and solar-plant risk in Gangwon (Renewable Energy).','원통형 구조물 충격력(Computers and Geotechnics), 거석 연행 토석류(Engineering Geology), 강원 산지 태양광 위험도(Renewable Energy).'],
     ['2023','img:images/field-release-tank.jpg','Real-scale debris flow test in Landslides','실규모 토석류 실험 논문 Landslides 게재','Key findings and lessons learned from releasing a debris flow down a natural gully.','자연 계곡에서 수행한 실규모 토석류 실험의 핵심 결과와 교훈을 정리했습니다.'],
@@ -770,8 +820,8 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
     ['2023','flow','New NRF project on debris flow–structure interaction','토석류-대책구조물 상호작용 연구 착수','A five-year National Research Foundation project on real-scale experiments and risk assessment started in June 2023.','지반 침식·연행을 고려한 실증 실험과 리스크 평가에 관한 한국연구재단 5년 과제를 2023년 6월 시작했습니다.'],
     ['2021','medal','Commendation from the Minister of the Interior and Safety','행정안전부장관 표창','Our PI received a commendation from the Minister of the Interior and Safety.','윤찬영 교수가 행정안전부장관 표창을 받았습니다.']
   ];
-  document.getElementById('track').innerHTML = news.map(([y, ic, te, tk, de, dk], i) =>
-    `<article class="card-n"><div class="thumb" style="background:${bgs[i % bgs.length]}">${ic.startsWith('img:') ? `<img src="${esc(ic.slice(4))}" alt="" loading="lazy">` : icons[ic]}</div><time>${esc(y)}</time><h3><span class="en">${esc(te)}</span><span class="ko">${esc(tk)}</span></h3><p><span class="en">${esc(de)}</span><span class="ko">${esc(dk)}</span></p></article>`).join('');
+  document.getElementById('track').innerHTML = news.map(([y, ic, te, tk, de, dk, link], i) =>
+    `<article class="card-n"><div class="thumb" style="background:${bgs[i % bgs.length]}">${ic.startsWith('img:') ? `<img src="${esc(ic.slice(4))}" alt="" loading="lazy">` : icons[ic]}</div><time>${esc(y)}</time><h3><span class="en">${esc(te)}</span><span class="ko">${esc(tk)}</span></h3><p><span class="en">${esc(de)}</span><span class="ko">${esc(dk)}</span></p>${link ? `<a class="more" href="${esc(link)}"${link.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}><span class="en">${link.startsWith('http') ? 'Read on NGI ↗' : 'More below ↓'}</span><span class="ko">${link.startsWith('http') ? 'NGI 기사 보기 ↗' : '자세히 보기 ↓'}</span></a>` : ''}</article>`).join('');
   const track = document.getElementById('track');
   const step = d => track.scrollBy({left: d * (track.firstElementChild.offsetWidth + 24), behavior: 'smooth'});
   document.getElementById('prev').addEventListener('click', () => step(-1));
