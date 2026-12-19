@@ -234,6 +234,10 @@ details ol span{color:var(--muted)}
 /* people */
 .pi{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;margin-top:40px}
 .av{width:132px;height:132px;border-radius:50%;background:var(--card);border:2px solid var(--accent);display:grid;place-items:center;font:700 40px Rajdhani,"Noto Sans KR",sans-serif}
+img.av{object-fit:cover;object-position:50% 22%;display:block;padding:0}
+.team-photo{margin:32px 0 0}
+.team-photo img{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:50% 25%;display:block;border-radius:2px}
+.team-photo figcaption{font-size:14px;color:var(--muted);margin-top:8px}
 .pi .role{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
 .pi h3{font-size:clamp(30px,3.4vw,42px);margin:4px 0 8px}
 .pi p{color:var(--muted)}
@@ -694,8 +698,12 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
 <section class="band" id="people" style="padding-top:0">
   <div class="wrap">
     <h2><span class="en">Meet our team</span><span class="ko">구성원</span></h2>
+    <figure class="team-photo">
+      <img src="images/lab-group-2024.jpg" alt="EARTH Lab members at the KSCE 2024 Civil Expo" loading="lazy">
+      <figcaption><span class="en">EARTH Lab at the KSCE 2024 Civil Expo, ICC Jeju (October 2024)</span><span class="ko">대한토목학회 2024 CIVIL EXPO, 제주국제컨벤션센터 (2024년 10월)</span></figcaption>
+    </figure>
     <div class="pi">
-      <div class="av"><span class="en">CY</span><span class="ko">윤</span></div>
+      <img class="av" src="images/pi-yune.jpg" alt="Prof. Chan-Young Yune" width="132" height="132">
       <div>
         <p class="role"><span class="en">Principal investigator</span><span class="ko">책임교수</span></p>
         <h3><span class="en">Prof. Chan-Young Yune</span><span class="ko">윤찬영 교수</span></h3>
