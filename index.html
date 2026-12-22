@@ -10,313 +10,300 @@
 <link rel="icon" href="favicon.ico?v=3" sizes="48x48">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
 <meta name="theme-color" content="#0b1726">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EARTH Lab | Kangwon National University">
+<meta property="og:description" content="Geotechnical hazards, testing and energy: from laboratory flumes to full-scale debris-flow experiments. 강원대학교 지반재해·에너지 연구실">
+<meta property="og:url" content="https://earthlab-knu.github.io/earth-lab/">
+<meta property="og:image" content="https://earthlab-knu.github.io/earth-lab/images/jinbu-site-drone.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Figtree:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=Figtree:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  color-scheme:dark;
-  --bg:#0b1726;
-  --bg2:#10223a;
-  --ink:#eef1f5;
-  --muted:#a9b6c6;
-  --accent:#e2622f;
-  --line:#ffffff1f;
-  --card:linear-gradient(160deg,#173452,#0f2036);
+/* ---------- colour and type ---------- */
+:root,.dark{
+  --bg:#0b1726;--bg2:#101f33;--panel:#14273f;--ink:#f1f4f7;--muted:#b0bccb;
+  --accent:#ee7a4b;--line:#ffffff24;
 }
+.light{
+  --bg:#fff;--bg2:#f3f4f5;--panel:#fff;--ink:#14202e;--muted:#515e6d;
+  --accent:#b5441a;--line:#14202e24;
+}
+:root{color-scheme:dark;--btn:#c74e1f}
+.light{color-scheme:light}
+.light.alt{--bg:#f3f4f5}
+.dark.alt{--bg:#101f33}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:#0b1726;color:var(--ink);font:17px/1.65 Figtree,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
 [data-lang=en] .ko,[data-lang=ko] .en{display:none}
-[data-lang=ko] body{font-family:"Noto Sans KR",Figtree,system-ui,sans-serif;font-size:16px}
-h1,h2,h3,.disp{font-family:Rajdhani,"Noto Sans KR",sans-serif;font-weight:600;line-height:1.1;margin:0}
-[data-lang=ko] h1,[data-lang=ko] h2,[data-lang=ko] h3,[data-lang=ko] .disp{font-weight:500;letter-spacing:-.01em}
-h2{font-size:clamp(32px,4vw,48px)}
-h3{font-size:24px}
-p{margin:0}
-a{color:inherit}
+[data-lang=ko] body{font-family:Figtree,"Noto Sans KR",system-ui,sans-serif;font-size:16px;line-height:1.75;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3{font-family:Archivo,"Noto Sans KR",sans-serif;font-weight:600;line-height:1.15;letter-spacing:-.015em;margin:0;text-wrap:balance}
+[data-lang=ko] h1,[data-lang=ko] h2,[data-lang=ko] h3{line-height:1.3;letter-spacing:-.025em}
+h2{font-size:clamp(30px,3.6vw,44px)}
+h3{font-size:20px}
+p{margin:0;text-wrap:pretty}
+a{color:inherit;text-underline-offset:4px}
+img{max-width:100%}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1180px;margin-inline:auto}
-.rule{border:0;border-top:1px solid var(--accent);margin:0 0 clamp(40px,6vw,72px)}
-.center{text-align:center}
-.lead{color:var(--muted);max-width:68ch;margin:18px auto 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;background:var(--accent);color:#fff;text-decoration:none;font:600 14px/1 Figtree,"Noto Sans KR",sans-serif;letter-spacing:.12em;text-transform:uppercase;border-radius:2px}
-.btn:hover{background:#f07443}
-.note{font-size:14px;color:var(--muted);margin-top:20px}
+.band{background:var(--bg);color:var(--ink);padding-block:clamp(64px,8vw,116px);padding-inline:max(5vw,16px)}
+.band.join-up{padding-top:0}
+.wrap{max-width:1200px;margin-inline:auto}
+.lead{color:var(--muted);max-width:66ch;margin-top:16px}
+.k{color:var(--accent);font-weight:600;font-size:15px;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;background:var(--btn);color:#fff;text-decoration:none;font-weight:600;font-size:16px;line-height:1.2;border-radius:4px;transition:background .2s}
+.btn:hover{background:#a93f15}
+.btn.ghost{background:#ffffff14;box-shadow:inset 0 0 0 1px #ffffff80}
+.btn.ghost:hover{background:#ffffff2e}
+.note{font-size:15px;color:var(--muted);margin-top:24px}
 .note a{color:var(--accent)}
 
-/* header */
+/* ---------- header ---------- */
 header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
-header.solid{background:#0b1726ee;backdrop-filter:blur(6px)}
-header .wrap{display:flex;align-items:center;gap:14px;min-height:84px;padding-inline:max(5vw,16px);max-width:none}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.logo svg{width:58px;height:58px;flex:none}
-.logo b{font:700 26px/.9 Rajdhani,sans-serif;letter-spacing:.04em;display:block;white-space:nowrap}
-@media(max-width:420px){header .wrap{gap:10px}.logo{gap:9px;min-width:0}.logo svg{width:46px;height:46px}.logo small{font-size:11px;letter-spacing:0;text-transform:none}#lang{padding:0 12px}}
-.logo small{display:block;margin-top:4px;font:500 11px/1.3 Figtree,"Noto Sans KR",sans-serif;color:#ffffffcc;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+header.solid{background:#0b1726f5;box-shadow:0 1px 0 #ffffff1f}
+header .wrap{display:flex;align-items:center;gap:14px;min-height:76px;padding-inline:max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;color:#fff}
+.logo svg{width:50px;height:50px;flex:none}
+.logo b{font:700 21px/1 Archivo,sans-serif;display:block;white-space:nowrap}
+.logo small{display:block;margin-top:5px;font-size:12px;line-height:1.3;color:#ffffffd0;white-space:nowrap}
 .topnav{display:flex;gap:clamp(18px,2.4vw,34px);margin-right:clamp(8px,1.6vw,22px)}
-.topnav a{font:600 15px/1 Figtree,"Noto Sans KR",sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#fff;padding:12px 0;border-bottom:2px solid transparent;white-space:nowrap}
-.topnav a:hover,.topnav a:focus-visible{border-bottom-color:var(--accent)}
+.topnav a{font-weight:600;font-size:16px;line-height:1;text-decoration:none;color:#fff;padding:14px 0 12px;border-bottom:2px solid transparent;white-space:nowrap}
+.topnav a:hover,.topnav a[aria-current]{border-bottom-color:#ee7a4b}
 @media(max-width:900px){.topnav{display:none}}
-html{scroll-padding-top:90px}
-#lang{white-space:nowrap;font:600 14px Figtree,"Noto Sans KR",sans-serif;color:#fff;background:#ffffff1c;border:1px solid #ffffff55;border-radius:999px;padding:0 16px;min-height:40px;cursor:pointer}
-#menu{background:none;border:0;cursor:pointer;width:52px;height:48px;display:grid;place-content:center;gap:9px}
-#menu i{display:block;width:44px;height:2px;background:#fff;transition:transform .3s}
-header.open #menu i:first-child{transform:translateY(5.5px) rotate(45deg)}
-header.open #menu i:last-child{transform:translateY(-5.5px) rotate(-45deg)}
-#overlay{position:fixed;inset:0;z-index:15;background:linear-gradient(160deg,#16314d,#0b1726);display:none;align-items:center;padding:110px max(5vw,16px) 40px;overflow:auto}
+#lang{white-space:nowrap;font:600 14px Figtree,"Noto Sans KR",sans-serif;color:#fff;background:#ffffff14;border:1px solid #ffffff66;border-radius:4px;padding:0 14px;min-height:44px;cursor:pointer}
+#menu{background:none;border:0;cursor:pointer;width:44px;height:44px;display:grid;place-content:center;gap:8px}
+#menu i{display:block;width:30px;height:2px;background:#fff;transition:transform .3s}
+header.open #menu i:first-child{transform:translateY(5px) rotate(45deg)}
+header.open #menu i:last-child{transform:translateY(-5px) rotate(-45deg)}
+@media(max-width:420px){header .wrap{gap:8px}.logo{gap:9px}.logo svg{width:42px;height:42px}.logo small{font-size:11px}#lang{padding:0 10px}}
+#overlay{position:fixed;inset:0;z-index:15;background:#0b1726;color:#fff;display:none;padding:110px max(5vw,16px) 40px;overflow:auto}
 header.open + #overlay{display:flex}
-#overlay nav{max-width:1180px;width:100%;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:6px 40px}
-#overlay a{font:600 clamp(28px,4vw,40px)/1.5 Rajdhani,"Noto Sans KR",sans-serif;text-decoration:none;border-bottom:1px solid var(--line)}
-#overlay a:hover{color:var(--accent)}
+#overlay nav{max-width:1200px;width:100%;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 40px}
+#overlay a{font:600 clamp(21px,2.6vw,28px)/1.3 Archivo,"Noto Sans KR",sans-serif;padding:14px 0;text-decoration:none;border-bottom:1px solid #ffffff24}
+#overlay a:hover{color:#ee7a4b}
 
-/* hero */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;place-items:center;text-align:center;overflow:hidden;isolation:isolate}
-.hero{background:#2a2230}
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:#1a2430;overflow:hidden;isolation:isolate}
 .hero video.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#b9542e99 0%,#7a3d4873 35%,#2c2c4880 70%,#0d1d30 100%),radial-gradient(ellipse at center,#0d1d3066,#0d1d3000 60%)}
-.hero .txt{padding:140px max(5vw,16px) 120px;max-width:980px}
-.hero h1{font-weight:500;font-size:clamp(36px,5.4vw,64px);line-height:1.12;text-shadow:0 2px 24px #0006}
-.hero h1 b{font-weight:700}
-[data-lang=ko] .hero h1{font-weight:400}
-.grains{display:block;width:150px;height:110px;margin:0 auto 34px}
-.grains circle{fill:#fff}
-.grains .o{fill:none;stroke:#fff;stroke-width:2}
-.grains g{animation:flow 6s ease-in-out infinite}
-.grains g:nth-child(2){animation-delay:-2s}
-.grains g:nth-child(3){animation-delay:-4s}
-@keyframes flow{0%,100%{transform:translate(0,0)}50%{transform:translate(6px,4px)}}
-.credit{position:absolute;right:max(5vw,16px);bottom:28px;font-size:12px;color:#ffffffb3;text-align:end;max-width:30%}
-@media(max-width:700px){.credit{bottom:64px;max-width:none;left:16px;right:16px;text-align:center}}
-.scrollcue{position:absolute;bottom:28px;left:50%;translate:-50% 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#ffffffaa;text-decoration:none}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0b1726b3 0,#0b172633 24%,#0b17264d 45%,#0b1726e6 84%,#0b1726 100%),linear-gradient(90deg,#0b172680,#0b172600 65%)}
+.hero .txt{width:100%;max-width:calc(1200px + 10vw);margin-inline:auto;padding:130px max(5vw,16px) 44px}
+.hero h1{font-size:clamp(36px,5.4vw,68px);line-height:1.06;max-width:17ch}
+[data-lang=ko] .hero h1{font-size:clamp(32px,4.7vw,58px);line-height:1.25;max-width:16em}
+.hero .sub{margin-top:18px;font-size:clamp(17px,1.6vw,20px);line-height:1.6;max-width:56ch;color:#fffffff0}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.stats{list-style:none;margin:0 auto;padding:22px max(5vw,16px) 20px;width:100%;max-width:calc(1200px + 10vw);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px}
+.stats li{border-top:1px solid #ffffff59;padding-top:14px;font-size:15px;line-height:1.45;color:#ffffffd9}
+.stats b{display:block;font:600 clamp(26px,2.7vw,36px)/1.1 Archivo,sans-serif;letter-spacing:-.02em;color:#fff;margin-bottom:4px}
+.credit{font-size:13px;color:#ffffffa8;padding:0 max(5vw,16px) 20px;width:100%;max-width:calc(1200px + 10vw);margin-inline:auto}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-/* intro */
-.intro{background:linear-gradient(#0d1d30,var(--bg))}
-.intro .big{font:500 clamp(28px,3.6vw,42px)/1.25 Rajdhani,"Noto Sans KR",sans-serif;max-width:30ch;margin-inline:auto}
-.intro .big b{font-weight:700}
-.hero .sub{margin-top:16px;font:500 clamp(17px,1.9vw,22px)/1.4 Figtree,sans-serif;color:#fffffff0;text-shadow:0 1px 12px #0008}
-[data-lang=ko] .hero .sub{display:none}
-.hero .acro{margin-top:22px;font:500 clamp(15px,1.7vw,20px)/1.5 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffffffe0;text-shadow:0 1px 12px #0008}
-.hero .acro b{color:#f2a070;font-weight:800}
-.hero .acro span{text-transform:none;letter-spacing:.04em;font-style:italic;white-space:nowrap}
-.intro .why{margin-top:clamp(56px,7vw,90px);font-size:clamp(32px,4vw,46px)}
-.intro .why em{font-style:normal;color:var(--accent)}
-.intro .why + .lead{margin-top:14px}
-.letters{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);text-align:center}
-.letters li{background:var(--bg);padding:26px 16px 30px;display:flex;flex-direction:column;align-items:center;gap:6px}
-.letters b{font:700 64px/1 Rajdhani,sans-serif;color:var(--accent)}
-.letters strong{font:600 22px/1.2 Rajdhani,sans-serif;letter-spacing:.06em;text-transform:uppercase}
-.letters li > span{font-size:15px;color:var(--muted);line-height:1.5}
-@media(max-width:860px){.letters{grid-template-columns:repeat(2,minmax(0,1fr))}.letters li:last-child{grid-column:1/-1}}
-.intro .q{font:700 clamp(21px,2.2vw,26px)/1.3 Rajdhani,"Noto Sans KR",sans-serif;margin-top:26px}
+/* latest strip */
+.latest{background:var(--btn);color:#fff;display:block;text-decoration:none;padding:16px max(5vw,16px)}
+.latest .wrap{display:flex;gap:6px 20px;flex-wrap:wrap;align-items:baseline}
+.latest b{font-weight:700}
+.latest span.go{margin-left:auto;font-weight:600}
+.latest:hover .go{text-decoration:underline}
+@media(max-width:760px){.latest span.go{margin-left:0}}
 
-/* methods */
-.methods h2{text-align:center;margin-bottom:clamp(36px,5vw,64px)}
-.m{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;margin-bottom:clamp(48px,6vw,88px)}
-.m:nth-child(odd) .pic{order:2}
-.m .pic{border-radius:4px;overflow:hidden;aspect-ratio:3/2;background:#0f2036}
-.m .pic svg,.m .pic img{width:100%;height:100%;display:block;object-fit:cover}
+/* ---------- about ---------- */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:start}
+.about .big{font:600 clamp(26px,3vw,38px)/1.25 Archivo,"Noto Sans KR",sans-serif;letter-spacing:-.02em;text-wrap:balance}
+[data-lang=ko] .about .big{line-height:1.45}
+.about .lead{margin-top:0}
+.about .q{margin-top:18px;font-weight:600}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+.why{margin-top:clamp(56px,7vw,88px);font-size:clamp(24px,2.6vw,32px)}
+.letters{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
+.letters li{border-top:2px solid var(--accent);padding-top:18px}
+.letters b{display:block;font:700 clamp(52px,6vw,80px)/.9 Archivo,sans-serif;letter-spacing:-.04em;color:var(--accent)}
+.letters strong{display:block;font:600 20px/1.2 Archivo,sans-serif;margin:16px 0 6px}
+.letters li > span{font-size:15px;color:var(--muted);line-height:1.55}
+@media(max-width:860px){.letters{grid-template-columns:minmax(0,1fr);gap:0}.letters li{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:12px;border-top:1px solid var(--line);padding:16px 0}.letters b{font-size:48px;grid-row:1/3}.letters strong{margin:0 0 4px}.letters li > span{grid-column:2}.letters li > .en,.letters li > .ko{grid-column:2}}
+
+/* ---------- research ---------- */
+.areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px;margin-top:40px}
+.area{border-top:1px solid var(--line);padding:24px 0 32px}
+.area h3{margin-bottom:10px}
+.area p{color:var(--muted);font-size:16px}
+.area.core{grid-column:1/-1;background:var(--panel);border:0;border-radius:6px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(28px,5vw,64px);padding:clamp(24px,3.4vw,44px);margin-bottom:28px}
+.area.core h3{font-size:clamp(25px,2.6vw,34px)}
+.area.core .k{color:var(--accent);font-size:15px}
+.area.core ul{margin:0;padding-left:18px;color:var(--muted);display:grid;gap:8px;align-content:center}
+.area.core li::marker{color:var(--accent)}
+@media(max-width:900px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.area.core{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.areas{grid-template-columns:minmax(0,1fr)}.area{padding:20px 0 22px}}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags > span{font-size:14px;line-height:1.4;padding:5px 11px;border:1px solid var(--line);border-radius:4px}
+.tags > span.hl{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+
+/* approach */
+.methods h2{margin-bottom:clamp(28px,4vw,48px)}
+.ms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.m .pic{border-radius:4px;overflow:hidden;aspect-ratio:3/2;background:#0f2036;margin-bottom:20px}
+.m .pic img{width:100%;height:100%;display:block;object-fit:cover}
 .m .pic.fig{background:#fff}
 .m .pic.fig img{object-fit:contain}
+.m h3{font-size:21px;margin-bottom:10px}
+.m p{color:var(--muted);font-size:16px}
+@media(max-width:900px){.ms{grid-template-columns:minmax(0,1fr);gap:44px}}
+
+/* spotlight */
+.spot{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(28px,5vw,72px);align-items:start}
+.spot h2{font-size:clamp(25px,2.7vw,34px);margin-bottom:16px}
+.spot-txt p:not(.k){color:var(--muted)}
+.spot .src{font-size:15px;margin-top:18px;border-top:1px solid var(--line);padding-top:14px}
+.spot .src a{color:var(--accent)}
+.spot-figs{display:grid;gap:22px}
+.spot-figs figure{margin:0}
+.spot-figs img{width:100%;display:block;background:#fff;border-radius:4px}
+figcaption{font-size:14px;line-height:1.5;color:var(--muted);margin-top:8px}
+@media(max-width:900px){.spot{grid-template-columns:minmax(0,1fr)}}
 
 /* gallery */
-.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px;margin-top:36px}
 .gal figure{margin:0}
-.gal .ph{aspect-ratio:4/3;overflow:hidden;border-radius:2px;background:#fff}
-.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.gal .ph{aspect-ratio:4/3;overflow:hidden;border-radius:4px;background:#fff}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
 .gal img.c{object-fit:contain}
-.gal figure:hover img{transform:scale(1.04)}
-.gal figcaption{margin-top:10px;font-size:15px;color:var(--muted)}
-.gal figcaption b{display:block;color:var(--ink);font:600 20px/1.2 Rajdhani,"Noto Sans KR",sans-serif;margin-bottom:2px}
-@media(max-width:860px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.gal{grid-template-columns:minmax(0,1fr)}}
-.card-n .thumb{overflow:hidden}
-.card-n .thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.m h3{font-size:clamp(26px,2.8vw,34px);margin-bottom:14px}
-.m p{color:var(--muted)}
-@media(max-width:800px){.m{grid-template-columns:minmax(0,1fr)}.m:nth-child(odd) .pic{order:0}}
+.gal figcaption{margin-top:12px;font-size:15px}
+.gal figcaption b{display:block;color:var(--ink);font:600 18px/1.35 Archivo,"Noto Sans KR",sans-serif;margin-bottom:3px}
+@media(max-width:860px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}}
+@media(max-width:480px){.gal{grid-template-columns:minmax(0,1fr)}}
 
-/* explore */
-.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
-.ex{background:var(--card);padding:36px 30px 40px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px;border-radius:2px}
-.ex svg{width:120px;height:120px}
-.ex h3{font-size:30px}
-.ex p{color:var(--muted);font-size:16px;flex:1}
+/* ---------- field ---------- */
+.field{position:relative;overflow:hidden;isolation:isolate;background:#1a1d20;min-height:min(92vh,800px);display:flex;align-items:flex-end}
+.field .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.field::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b1726f2 0,#0b1726cc 38%,#0b172626 70%,#0b172600)}
+.field .wrap{width:100%}
+.field .in{max-width:560px}
+.field h2{font-size:clamp(34px,4.6vw,56px);margin-bottom:18px}
+.field p:not(.k),.field li{color:#e8edf2}
+.field ul{margin:16px 0 0;padding-left:20px;display:grid;gap:6px}
+.field li::marker{color:var(--accent)}
+.field .src{margin-top:20px;font-size:15px;border-top:1px solid #ffffff44;padding-top:12px}
+.field .cap{position:absolute;right:max(5vw,16px);bottom:16px;font-size:13px;text-shadow:0 1px 6px #000}
+@media(max-width:760px){.field::before{background:linear-gradient(#0b172680,#0b1726eb 45%)}.field .cap{display:none}}
+
+/* October 2026 experiment */
+.feat-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px clamp(28px,5vw,72px);align-items:end}
+.feat h2{font-size:clamp(27px,3vw,38px)}
+.feat p:not(.k){color:var(--muted)}
+.feat-pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:36px 0}
+.feat-pics figure{margin:0}
+.feat-pics img{width:100%;aspect-ratio:16/8.5;object-fit:cover;display:block;border-radius:4px}
+.facts{list-style:none;margin:0 0 32px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 28px}
+.facts li{border-top:2px solid var(--accent);padding-top:12px}
+.facts b{display:block;font:600 clamp(23px,2.5vw,32px)/1.15 Archivo,sans-serif;letter-spacing:-.02em}
+.facts span{font-size:15px;color:var(--muted)}
+.feat-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px clamp(28px,5vw,72px)}
+.feat .links{margin-top:14px}
+.feat .links a{color:var(--accent);font-weight:600}
+@media(max-width:800px){.feat-head,.feat-body{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.feat-pics{gap:12px}}
 
 /* video */
-.video{background:linear-gradient(#0b1726,#10223a)}
-.video .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(28px,4vw,56px);align-items:center}
-.video .k{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
-.video p.d{color:var(--muted);margin-top:16px}
-.frame{position:relative;aspect-ratio:16/9;background:#000;border-radius:2px;overflow:hidden;box-shadow:0 20px 60px #0008}
+.video .grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4vw,56px);align-items:center}
+.video h2{font-size:clamp(25px,2.7vw,34px)}
+.video p.d{color:var(--muted);margin-top:14px}
+.frame{position:relative;aspect-ratio:16/9;background:#000;border-radius:4px;overflow:hidden}
 .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.video .yt{display:inline-block;margin-top:18px;color:var(--accent);font-size:15px}
+.video .yt{display:inline-block;margin-top:16px;color:var(--accent);font-weight:600}
 @media(max-width:860px){.video .grid{grid-template-columns:minmax(0,1fr)}}
 
-/* news */
-.news{background:var(--bg2)}
-.news .head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+/* ---------- news ---------- */
+.news .head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:32px}
 .arrows{display:flex;gap:8px}
-.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff55;background:none;color:#fff;font-size:20px;cursor:pointer}
-.track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,calc((100% - 48px)/3));gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.arrows button{width:44px;height:44px;border-radius:4px;border:1px solid var(--line);background:none;color:var(--ink);font-size:22px;line-height:1;cursor:pointer}
+.arrows button:hover{background:var(--ink);color:var(--bg)}
+.track{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,calc((100% - 56px)/3));gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin}
 .card-n{scroll-snap-align:start}
-.card-n .thumb{aspect-ratio:16/10;border-radius:2px;display:grid;place-items:center;margin-bottom:16px}
-.card-n .thumb svg{width:38%;height:auto}
-.card-n time{font-size:13px;color:var(--accent);font-weight:600}
-.card-n h3{font-size:23px;margin:6px 0 8px}
+.card-n .thumb{aspect-ratio:16/10;border-radius:4px;overflow:hidden;display:grid;place-items:center;margin-bottom:16px;background:#14273f}
+.card-n .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.card-n .thumb svg{width:26%;height:auto}
+.card-n time{font-size:14px;color:var(--accent);font-weight:600}
+.card-n h3{margin:4px 0 8px;line-height:1.35}
 .card-n p{color:var(--muted);font-size:15px}
+.card-n .more{display:inline-block;margin-top:10px;color:var(--accent);font-size:15px;font-weight:600}
 
-/* research areas */
-.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
-.area{background:var(--bg);padding:28px 24px}
-.area h3{font-size:24px;margin-bottom:10px}
-.area p{color:var(--muted);font-size:15px}
-.area.core{grid-column:1/-1;background:var(--card);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
-.area.core h3{font-size:clamp(28px,3vw,38px)}
-.area.core .k{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
-.area.core ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px;display:grid;gap:6px}
-@media(max-width:760px){.area.core{grid-template-columns:minmax(0,1fr)}}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.tags span{font-size:13px;padding:3px 10px;border:1px solid #ffffff33;border-radius:999px;color:#dfe6ee}
-
-/* field */
-.field{position:relative;overflow:hidden;isolation:isolate;background:#2a1c14;min-height:min(92vh,820px);display:flex;align-items:center}
-.field .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.field::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#1a1210f2 0%,#1a1210c4 42%,#1a121030 75%,#1a121000 100%)}
-.field .wrap{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.field .wrap>div:first-child{grid-column:1}
-.field .wrap>div:last-child{grid-column:1}
-.field .cap{position:absolute;right:max(5vw,16px);bottom:18px;font-size:13px;color:#ffffffcc;text-shadow:0 1px 6px #000}
-@media(max-width:760px){.field::before{background:linear-gradient(#1a1210e6,#1a1210cc 60%,#1a121088)}}
-.field .huge{font:700 clamp(52px,8vw,104px)/.95 Rajdhani,"Noto Sans KR",sans-serif}
-.field p,.field li{color:#f0e2d6}
-.field ul{margin:18px 0 0;padding-left:20px}
-.field .src{margin-top:18px;font-size:14px;border-top:1px solid #ffffff44;padding-top:12px}
-@media(max-width:760px){.field .wrap{grid-template-columns:minmax(0,1fr)}}
-
-/* projects */
-.tl{margin-top:40px}
-.tl .row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding-block:18px;border-top:1px solid var(--line)}
-.tl .when{font:700 18px Rajdhani,sans-serif;color:var(--muted)}
-.tl .now .when{color:var(--accent)}
-.tl h3{font:600 17px/1.45 Figtree,"Noto Sans KR",sans-serif}
-.tl .who{font-size:14px;color:var(--muted)}
-@media(max-width:600px){.tl .row{grid-template-columns:minmax(0,1fr);gap:4px}}
-details{margin-top:24px;border:1px solid var(--line)}
-summary{cursor:pointer;padding:14px 18px;font-weight:600;min-height:48px}
-details .in{padding:0 18px 18px}
-details ol{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15px}
-details ol span{color:var(--muted)}
-
-/* publications */
-.year{display:grid;grid-template-columns:100px minmax(0,1fr);gap:20px;border-top:1px solid var(--line);padding-block:22px}
-.year>b{font:700 32px/1 Rajdhani,sans-serif;color:var(--accent)}
-.year ol{list-style:none;margin:0;padding:0;display:grid;gap:16px}
-.pub .t{font-weight:600}
-.pub .a{font-size:15px;color:var(--muted)}
+/* ---------- publications, projects, patents ---------- */
+.year{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;border-top:1px solid var(--line);padding-block:26px}
+.year>b{font:600 28px/1.1 Archivo,sans-serif;letter-spacing:-.02em}
+.year ol{list-style:none;margin:0;padding:0;display:grid;gap:20px}
+.pub .t{font-weight:600;font-size:17px;line-height:1.45}
+.pub .a{font-size:15px;color:var(--muted);margin-top:3px}
 .pub .a strong{color:var(--ink);font-weight:600}
 .pub .j{font-style:italic}
-.pub a{color:var(--accent);text-decoration:none;font-size:14px}
-@media(max-width:560px){.year{grid-template-columns:minmax(0,1fr);gap:8px}}
+.pub a{color:var(--accent);font-weight:600}
+@media(max-width:600px){.year{grid-template-columns:minmax(0,1fr);gap:10px}}
+.tl{margin-top:36px}
+.tl .row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding-block:18px;border-top:1px solid var(--line)}
+.tl .when{font-weight:600;color:var(--muted)}
+.tl .now .when{color:var(--accent)}
+.tl h3{font:600 17px/1.5 Figtree,"Noto Sans KR",sans-serif;letter-spacing:0}
+.tl .who{font-size:15px;color:var(--muted)}
+@media(max-width:600px){.tl .row{grid-template-columns:minmax(0,1fr);gap:4px}}
+details{margin-top:24px;border:1px solid var(--line);border-radius:4px}
+summary{cursor:pointer;padding:14px 18px;font-weight:600;min-height:48px}
+details .in{padding:0 18px 18px}
+details ol{margin:0;padding-left:26px;display:grid;gap:8px;font-size:15px}
+details ol span{color:var(--muted)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:36px clamp(28px,5vw,72px);margin-top:36px}
+.list{list-style:none;margin:14px 0 0;padding:0}
+.list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;font-size:15px;line-height:1.55;border-top:1px solid var(--line);padding-block:11px}
+.list li > span{color:var(--muted);font-size:14px;white-space:nowrap}
 
-/* patents / honors / facilities */
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:24px;margin-top:40px}
-.panel{background:var(--card);padding:28px 26px;border-radius:2px}
-.panel h3{margin-bottom:6px}
-.list{list-style:none;margin:10px 0 0;padding:0;display:grid}
-.list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;font-size:15px;border-top:1px solid var(--line);padding-block:10px}
-.list li > span{color:var(--muted);font-size:13px;white-space:nowrap}
-.panel .tags span.hl{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
-.panel .tags span{font-size:14px;padding:6px 12px}
-
-/* people */
-.pi{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;margin-top:40px}
-.av{width:132px;height:132px;border-radius:50%;background:var(--card);border:2px solid var(--accent);display:grid;place-items:center;font:700 40px Rajdhani,"Noto Sans KR",sans-serif}
-img.av{object-fit:cover;object-position:50% 22%;display:block;padding:0}
-.team-photo{margin:32px 0 0}
-.team-photo img{width:100%;aspect-ratio:2/1;object-fit:cover;object-position:50% 25%;display:block;border-radius:2px}
-.team-photo figcaption{font-size:14px;color:var(--muted);margin-top:8px}
-.pi .role{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
-.pi h3{font-size:clamp(30px,3.4vw,42px);margin:4px 0 8px}
-.pi p{color:var(--muted)}
+/* ---------- people ---------- */
+.team{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:36px}
+.team-photo{margin:0}
+.team-photo img{width:100%;aspect-ratio:5/3;object-fit:cover;display:block;border-radius:4px}
+.av{width:168px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;display:block;border-radius:4px;margin-bottom:20px}
+.role{color:var(--accent);font-weight:600;font-size:15px}
+.pi h3{font-size:clamp(25px,2.6vw,32px);margin:2px 0 10px}
+.pi p:not(.role){color:var(--muted)}
 .pi a{color:var(--accent)}
-@media(max-width:520px){.pi{grid-template-columns:minmax(0,1fr)}}
-.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;margin-top:36px}
-.groups h3{font-size:15px;font-family:Figtree,"Noto Sans KR",sans-serif;font-weight:600;color:var(--accent);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
-.groups ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.groups li{font:600 21px/1.2 Rajdhani,"Noto Sans KR",sans-serif}
-.groups li small{display:block;font:400 14px Figtree,"Noto Sans KR",sans-serif;color:var(--muted);margin-top:2px}
+@media(max-width:860px){.team{grid-template-columns:minmax(0,1fr)}}
+.groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:48px}
+.groups h3{font-size:16px;line-height:1.4;color:var(--accent);letter-spacing:0;margin-bottom:14px;padding-top:14px;border-top:2px solid var(--accent)}
+.groups ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.groups li{font-weight:600;font-size:18px;line-height:1.4}
+@media(max-width:860px){.groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .scroll{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:13px;color:var(--muted);font-weight:600}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;color:var(--muted)}.stack td:empty{display:none}}
+th{font-size:14px;color:var(--muted);font-weight:600}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--muted)}.stack td:empty{display:none}}
 
-/* news links + featured experiment */
-.card-n .more{display:inline-block;margin-top:8px;color:var(--accent);font-size:14px;font-weight:600;text-decoration:none}
-.card-n .more:hover{text-decoration:underline}
-.feat{margin-top:clamp(40px,5vw,64px);background:var(--card);padding:clamp(24px,3.5vw,44px);border-radius:2px;border-top:3px solid var(--accent)}
-.feat .k{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
-.feat h3{font-size:clamp(26px,2.8vw,34px);margin-bottom:14px}
-.feat p{color:var(--muted)}
-.feat-head p:last-child{max-width:75ch}
-.feat-pics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0}
-.feat-pics figure{margin:0}
-.feat-pics img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:2px}
-.feat-pics figcaption{font-size:13px;color:var(--muted);margin-top:6px}
-.feat-body{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(24px,4vw,48px);align-items:start}
-.feat-body p + p{margin-top:12px}
-.facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-.facts li{background:#0f2036;padding:16px 14px}
-.facts b{display:block;font:700 clamp(24px,2.4vw,30px)/1.1 Rajdhani,sans-serif;color:#f2a070}
-.facts span{font-size:14px;color:var(--muted)}
-.feat .links a{color:var(--accent);font-weight:600}
-@media(max-width:900px){.feat-pics{grid-template-columns:repeat(2,minmax(0,1fr))}.feat-body{grid-template-columns:minmax(0,1fr)}}
-
-/* research spotlight */
-.spot{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(28px,4vw,56px);align-items:start;background:var(--card);padding:clamp(24px,3.5vw,44px);border-radius:2px}
-.spot .k{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
-.spot h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:14px}
-.spot-txt p{color:var(--muted)}
-.spot .src{font-size:14px;margin-top:16px}
-.spot .src a{color:var(--accent)}
-.spot-figs{display:grid;gap:18px}
-.spot-figs figure{margin:0}
-.spot-figs img{width:100%;display:block;background:#fff;border-radius:2px}
-.spot-figs figcaption{font-size:14px;color:var(--muted);margin-top:8px}
-@media(max-width:900px){.spot{grid-template-columns:minmax(0,1fr)}}
-
-/* office hours */
-.office{background:var(--bg2)}
+/* ---------- office hours ---------- */
 .oh{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(32px,5vw,72px);align-items:center}
-.oh .k{color:var(--accent);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
 .steps{margin:22px 0 28px;padding-inline-start:1.3em;color:var(--muted);display:grid;gap:6px}
 .steps li::marker{color:var(--accent);font-weight:700}
-.days{list-style:none;margin:0;padding:0;display:grid;gap:18px}
-.days li{background:var(--card);border-left:4px solid var(--accent);padding:26px 28px;border-radius:2px}
-.days b{display:block;font:700 30px/1.1 Rajdhani,"Noto Sans KR",sans-serif;letter-spacing:.04em}
-.days time{display:block;margin-top:6px;font:500 24px/1.2 Rajdhani,sans-serif;color:#f2a070}
-.days li.where{background:none;border:0;padding:0 4px;color:var(--muted);font-size:15px}
+.days{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.days li:not(.where){background:var(--panel);padding:24px 28px;border-radius:6px;display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between;align-items:baseline}
+.days b{font:600 24px/1.2 Archivo,"Noto Sans KR",sans-serif}
+.days time{font:600 22px/1.2 Archivo,sans-serif;color:var(--accent);white-space:nowrap}
+.days li.where{color:var(--muted);font-size:15px}
 #bookbtn[aria-disabled=true]{background:#4a5a6e;pointer-events:none}
 @media(max-width:800px){.oh{grid-template-columns:minmax(0,1fr)}}
 
-/* join + footer */
-.join{background:linear-gradient(150deg,#b8512b,#6b3346 55%,#1c2747)}
-.join .wrap{text-align:center}
-.join p{color:#f6e6dd;max-width:60ch;margin:18px auto 28px}
-footer{background:#060d17;padding:clamp(48px,6vw,80px) max(5vw,16px) 28px}
-footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
-footer h3{font-size:24px;margin-bottom:14px}
-footer p,footer dd{color:var(--muted);font-size:15px}
-footer dl{margin:0;display:grid;gap:10px}
-footer dt{font-size:13px;color:#7f8ea0}
+/* ---------- join and footer ---------- */
+.join{background:#a94318;color:#fff}
+.join .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:20px clamp(28px,5vw,72px)}
+.join p{color:#fff}
+.join .btn{margin-top:24px;background:#fff;color:#8f3510}
+.join .btn:hover{background:#ffe9df}
+@media(max-width:800px){.join .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:#070f1a;color:#eef1f5;padding:clamp(48px,6vw,80px) max(5vw,16px) 28px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
+footer h3{margin-bottom:18px}
+footer p,footer dd{color:#b0bccb;font-size:15px}
+footer dl{margin:0;display:grid;gap:12px}
+footer dt{font-size:14px;color:#8b99aa}
 footer dd{margin:0}
-footer nav{display:grid;gap:4px}
-footer nav a{font:500 20px/1.6 Rajdhani,"Noto Sans KR",sans-serif;color:var(--accent);text-underline-offset:4px}
-footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18px;font-size:13px;color:#7f8ea0}
-@media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+footer nav{display:grid;align-content:start}
+footer nav a{padding:7px 0;text-decoration:none}
+footer nav a:hover{text-decoration:underline}
+footer .copy{grid-column:1/-1;border-top:1px solid #ffffff24;padding-top:18px;font-size:14px;color:#8b99aa}
+@media(max-width:760px){footer .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap>div{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -357,10 +344,11 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
     <a href="#research"><span class="en">Research</span><span class="ko">연구분야</span></a>
     <a href="#gallery"><span class="en">Gallery</span><span class="ko">연구 현장</span></a>
     <a href="#field"><span class="en">Field site</span><span class="ko">실험장</span></a>
+    <a href="#gb2026"><span class="en">2026 barrier test</span><span class="ko">2026 실규모 실험</span></a>
     <a href="#video"><span class="en">Video</span><span class="ko">영상</span></a>
     <a href="#news"><span class="en">Lab news</span><span class="ko">소식</span></a>
-    <a href="#projects"><span class="en">Projects</span><span class="ko">연구과제</span></a>
     <a href="#publications"><span class="en">Publications</span><span class="ko">논문</span></a>
+    <a href="#projects"><span class="en">Projects</span><span class="ko">연구과제</span></a>
     <a href="#patents"><span class="en">Patents &amp; honors</span><span class="ko">특허·수상</span></a>
     <a href="#facilities"><span class="en">Facilities</span><span class="ko">장비</span></a>
     <a href="#people"><span class="en">People</span><span class="ko">구성원</span></a>
@@ -373,29 +361,35 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
 <section class="hero" id="home">
   <video class="bg" id="herovid" src="images/hero-loop.mp4" poster="images/hero-poster.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
   <div class="txt">
-    <svg class="grains" viewBox="0 0 150 110" aria-hidden="true">
-      <g><circle cx="30" cy="70" r="16"/><circle class="o" cx="56" cy="44" r="18"/><circle cx="64" cy="82" r="9"/></g>
-      <g><circle cx="92" cy="58" r="14"/><circle class="o" cx="112" cy="84" r="12"/><circle cx="84" cy="24" r="7"/></g>
-      <g><circle cx="126" cy="40" r="9"/><circle cx="40" cy="22" r="5"/><circle class="o" cx="12" cy="40" r="7"/></g>
-    </svg>
-    <h1><span class="en">Geotechnical <b>Hazards, Testing &amp; Energy</b></span><span class="ko">실험·해석·데이터로 <b>지반의 거동</b>을 규명합니다</span></h1>
-    <p class="sub en">From laboratory flumes to full-scale mountain gullies</p>
-    <p class="acro" aria-label="EARTH: Energy, AI, Resilience, Testing and Hazards in geotechnics"><b>E</b>nergy · <b>A</b>I · <b>R</b>esilience · <b>T</b>esting · <b>H</b>azards <span>in geotechnics</span></p>
+    <h1><span class="en">Geotechnical Hazards, Testing &amp; Energy</span><span class="ko">실험·해석·데이터로 지반의 거동을 규명합니다</span></h1>
+    <p class="sub"><span class="en">From laboratory flumes to full-scale mountain gullies</span><span class="ko">실내 수로부터 자연 계곡의 실규모 토석류 실험까지, 강원대학교 지반재해·에너지 연구실</span></p>
+    <div class="acts">
+      <a class="btn" href="#research"><span class="en">View research</span><span class="ko">연구 보기</span></a>
+      <a class="btn ghost" href="#field"><span class="en">Full-scale test site</span><span class="ko">실규모 실험장</span></a>
+    </div>
   </div>
+  <ul class="stats">
+    <li><b>824 m</b><span class="en">natural gully for full-scale tests</span><span class="ko">실규모 실험용 자연 계곡</span></li>
+    <li><b>600 m³</b><span class="en">debris release capacity</span><span class="ko">토석류 발생시설 용량</span></li>
+    <li><b>41</b><span class="en">research projects since 2007</span><span class="ko">2007년 이후 연구과제</span></li>
+    <li><b>11</b><span class="en">registered patents</span><span class="ko">등록 특허</span></li>
+  </ul>
   <p class="credit"><span class="en">Drone footage: real-scale debris-flow experiment in Jinbu · National Institute of Forest Science</span><span class="ko">진부 실규모 토석류 실험 드론 영상 · 촬영: 국립산림과학원</span></p>
-  <a class="scrollcue" href="#intro"><span class="en">Scroll</span><span class="ko">아래로</span> ↓</a>
 </section>
 
+<a class="latest" href="#gb2026"><div class="wrap"><b><span class="en">October 2026</span><span class="ko">2026년 10월</span></b><span><span class="en">Full-scale debris-flow barrier test with Geobrugg and NGI</span><span class="ko">Geobrugg·NGI와 실규모 토석류 방재시설 성능평가 실험 성공</span></span><span class="go"><span class="en">See the experiment</span><span class="ko">실험 내용 보기</span> →</span></div></a>
+
 <!-- INTRO -->
-<section class="band intro" id="intro">
-  <div class="wrap center">
-    <hr class="rule">
+<section class="band dark" id="intro">
+  <div class="wrap">
+    <div class="about">
     <p class="big"><span class="en">EARTH Lab investigates slope failure, debris flows, ground deformation, and geothermal energy systems.</span><span class="ko">EARTH Lab은 사면붕괴, 토석류, 지반변형, 지열에너지 시스템을 연구합니다.</span></p>
+      <div>
     <p class="lead"><span class="en">Korea's mountainous terrain and increasingly extreme rainfall expose slopes, rock masses, and infrastructure to severe geotechnical hazards. We combine soil mechanics, laboratory and field testing, monitoring, numerical modeling, and AI—spanning from element tests and flume experiments to full-scale debris-flow tests in a natural gully.</span><span class="ko">산지가 많고 극한강우가 잦아지는 국내 환경에서는 사면, 암반, 연약지반 위 사회기반시설의 안전 확보가 핵심 과제입니다. 지반재해·에너지 연구실(EARTH Lab)은 토질역학, 실내·현장 시험, 계측, 수치해석, AI를 결합하여 요소시험과 실내 수로부터 자연 계곡의 실규모 토석류 실험까지 폭넓게 수행합니다.</span></p>
     <p class="q"><span class="en">Our primary focus is understanding debris-flow mechanics and designing effective structural countermeasures.</span><span class="ko">토석류의 유동·침식 메커니즘을 규명하고, 현장에 적용 가능한 방호 대책구조물을 설계하는 것이 핵심 목표입니다.</span></p>
-
-    <h2 class="why"><span class="en">What <em>EARTH</em> Stands For</span><span class="ko"><em>EARTH</em> Lab의 핵심 키워드</span></h2>
-    <p class="lead"><span class="en">Five core research pillars in geotechnical engineering.</span><span class="ko">지반공학의 다섯 가지 핵심 축을 중심으로 연구합니다.</span></p>
+      </div>
+    </div>
+    <h2 class="why"><span class="en">What EARTH Stands For</span><span class="ko">EARTH Lab의 핵심 키워드</span></h2>
     <ol class="letters">
       <li><b>E</b><strong>Energy</strong><span class="en">Geothermal piles and ground heat exchangers</span><span class="ko">에너지 파일 및 지중열교환기 등 지열에너지</span></li>
       <li><b>A</b><strong>AI</strong><span class="en">Machine learning for prediction, inversion, and design</span><span class="ko">예측·역해석·설계를 위한 인공지능 및 머신러닝</span></li>
@@ -406,113 +400,8 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
   </div>
 </section>
 
-<!-- METHODS -->
-<section class="band methods" style="padding-top:0">
-  <div class="wrap">
-    <h2><span class="en">Research Approach</span><span class="ko">연구 방법</span></h2>
-
-    <div class="m">
-      <div class="pic"><img src="images/flume-baffles.jpg" alt="Large flume with an array of cylindrical baffles" loading="lazy"></div>
-      <div>
-        <h3><span class="en">From Laboratory Flumes to a Natural Gully</span><span class="ko">실내 수로에서 자연 계곡 실규모 검증까지</span></h3>
-        <p><span class="en">Our flume experiments isolate granular and two-phase flows, boulder entrainment, and erodible beds under controlled conditions. Findings are then validated at our full-scale test site in Jinbu, Gangwon Province, where UAV-LiDAR, terrestrial LiDAR, and handheld scanning quantify erosion and deposition volumes.</span><span class="ko">실내 수로 실험으로 입상류·2상 유동, 거석 연행, 침식성 바닥 조건을 통제된 환경에서 분석합니다. 도출된 결과는 강원도 진부의 실규모 실험장에서 자연 계곡을 대상으로 검증하며, 드론·지상 LiDAR와 핸드 스캐너로 침식과 퇴적량을 정밀하게 계측합니다.</span></p>
-      </div>
-    </div>
-
-    <div class="m">
-      <div class="pic"><img src="images/field-ringnet.jpg" alt="Flexible ring-net barrier installed across the natural gully at Jinbu" loading="lazy"></div>
-      <div>
-        <h3><span class="en">Debris-Flow Countermeasures and Impact Testing</span><span class="ko">토석류 대책구조물 설계 및 성능 평가</span></h3>
-        <p><span class="en">We evaluate cylindrical baffles, rigid barriers, flexible ring nets, and hybrid systems by measuring impact forces and energy dissipation. Scaled 3D-printed ring-net models are tested in the laboratory prior to full-scale field validation, with several designs registered as patents.</span><span class="ko">원통형 배플, 강성 방호벽, 유연 링네트 및 이를 결합한 복합 방호 시스템의 충격력과 에너지 소산 성능을 계측합니다. 3D 프린팅 링네트 모형으로 실내 검증을 거친 뒤 현장 실규모 실험으로 성능을 확인하며, 다수의 설계가 특허로 등록되었습니다.</span></p>
-      </div>
-    </div>
-
-    <div class="m">
-      <div class="pic fig"><img src="images/geo-mesh-ann.jpg" alt="Finite element mesh of a borehole heat exchanger and an artificial neural network diagram" loading="lazy"></div>
-      <div>
-        <h3><span class="en">Energy Geotechnics and Data-Driven Analysis</span><span class="ko">에너지 지반공학과 데이터 기반 해석</span></h3>
-        <p><span class="en">We analyze shallow geothermal systems and energy piles using multiphysics modeling, and apply artificial neural networks to predict undisturbed ground temperature and invert electrical resistivity tomography data. This work runs alongside ongoing research on soft-ground consolidation, frozen ground, and field monitoring.</span><span class="ko">저심도 지열 시스템과 에너지 파일을 다중물리 해석으로 분석하고, 인공신경망을 활용해 지중온도 예측과 전기비저항 탐사 역해석을 수행합니다. 이와 함께 연약지반 압밀, 동토, 계측관리 연구도 지속적으로 진행하고 있습니다.</span></p>
-      </div>
-    </div>
-
-    <div class="explore">
-      <div class="ex">
-        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60,6 A54,54 0 0 0 60,114" stroke="#e2622f" stroke-width="2.5" fill="none"/><path d="M42,80 C52,66 60,56 78,46 M48,88 C60,74 70,66 86,58" stroke="#e2622f" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="76" cy="36" r="5" fill="none" stroke="#e2622f" stroke-width="2.5"/><circle cx="90" cy="48" r="3" fill="#e2622f"/></svg>
-        <h3><span class="en">Research</span><span class="ko">연구분야</span></h3>
-        <p><span class="en">Debris flows, mitigation structures, soft and frozen ground, energy geotechnics, and AI.</span><span class="ko">토석류, 대책구조물, 연약지반·동토, 에너지 지반공학, AI.</span></p>
-        <a class="btn" href="#research"><span class="en">View Research</span><span class="ko">연구 보기</span></a>
-      </div>
-      <div class="ex">
-        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60,6 A54,54 0 0 0 60,114" stroke="#e2622f" stroke-width="2.5" fill="none"/><rect x="46" y="34" width="40" height="52" fill="none" stroke="#e2622f" stroke-width="3"/><path d="M54,48 h24 M54,58 h24 M54,68 h16" stroke="#e2622f" stroke-width="3" stroke-linecap="round"/></svg>
-        <h3><span class="en">Publications</span><span class="ko">논문</span></h3>
-        <p><span class="en">Peer-reviewed articles in Landslides, Engineering Geology, Computers and Geotechnics, and more.</span><span class="ko">Landslides, Engineering Geology, Computers and Geotechnics 등.</span></p>
-        <a class="btn" href="#publications"><span class="en">View Papers</span><span class="ko">논문 보기</span></a>
-      </div>
-      <div class="ex">
-        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60,6 A54,54 0 0 0 60,114" stroke="#e2622f" stroke-width="2.5" fill="none"/><circle cx="58" cy="50" r="10" fill="none" stroke="#e2622f" stroke-width="3"/><circle cx="84" cy="54" r="8" fill="none" stroke="#e2622f" stroke-width="3"/><path d="M40,88 c2,-16 34,-16 36,0 M74,86 c2,-12 22,-12 24,0" stroke="#e2622f" stroke-width="3" fill="none"/></svg>
-        <h3><span class="en">People</span><span class="ko">구성원</span></h3>
-        <p><span class="en">Faculty, researchers, and graduate students working together on geotechnical challenges.</span><span class="ko">국내외 연구교수, 연구원, 학생들이 함께 지반을 연구합니다.</span></p>
-        <a class="btn" href="#people"><span class="en">Meet the Team</span><span class="ko">구성원 보기</span></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- VIDEO -->
-<section class="band video" id="video">
-  <div class="wrap grid">
-    <div>
-      <p class="k"><span class="en">Field Video</span><span class="ko">현장 영상</span></p>
-      <h2><span class="en">Full-Scale Debris-Flow Barrier Test</span><span class="ko">자연 계곡 실규모 토석류 방호벽 실험</span></h2>
-      <p class="d"><span class="en">Joint field experiment with Geobrugg evaluating flexible barrier systems for debris-flow mitigation.</span><span class="ko">토석류 저감을 위한 유연 방호벽 시스템의 성능 검증을 위해 Geobrugg와 수행한 공동 현장실험 영상입니다.</span></p>
-      <a class="yt" href="https://www.youtube.com/watch?v=oPEbpvr_jCI"><span class="en">Watch on YouTube ↗</span><span class="ko">유튜브에서 보기 ↗</span></a>
-    </div>
-    <div class="frame">
-      <iframe src="https://www.youtube-nocookie.com/embed/oPEbpvr_jCI?rel=0" title="EARTH Lab and Geobrugg joint research video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
-    </div>
-  </div>
-</section>
-
-<!-- NEWS -->
-<section class="band news" id="news">
-  <div class="wrap">
-    <div class="head">
-      <h2><span class="en">News &amp; updates</span><span class="ko">연구실 소식</span></h2>
-      <div class="arrows"><button type="button" id="prev" aria-label="Previous">‹</button><button type="button" id="next" aria-label="Next">›</button></div>
-    </div>
-    <div class="track" id="track"></div>
-
-    <article class="feat" id="gb2026">
-      <div class="feat-head">
-        <p class="k"><time datetime="2026-10-14"><span class="en">14 October 2026</span><span class="ko">2026년 10월 14일</span></time> · <span class="en">Jinbu full-scale test site</span><span class="ko">진부 실규모 실험장</span></p>
-        <h3><span class="en">Full-scale debris-flow barrier test with Geobrugg and NGI</span><span class="ko">Geobrugg·NGI와 실규모 토석류 방재시설 성능평가 실험 성공</span></h3>
-        <p><span class="en">Together with Geobrugg (Switzerland) and the Norwegian Geotechnical Institute (NGI), we reproduced a full-scale debris flow in the natural gully at our Jinbu facility and evaluated the energy reduction and protective performance of two flexible barriers installed in series.</span><span class="ko">스위스 방재 전문기업 Geobrugg, 노르웨이 지반공학연구소(NGI)와 함께 진부 실험장의 자연계곡에서 실규모 토석류를 재현하고, 계곡부에 연속 설치한 두 개의 유연성 방호시설(Flexible barrier)의 에너지 저감 효과와 방재성능을 평가했습니다.</span></p>
-      </div>
-      <div class="feat-pics">
-        <figure><img src="images/gb2026-barrier1-before.jpg" alt="First flexible barrier in the gully before the debris flow" loading="lazy"><figcaption><span class="en">1st barrier · before</span><span class="ko">1차 방호시설 · 실험 전</span></figcaption></figure>
-        <figure><img src="images/gb2026-barrier1-impact.jpg" alt="Debris flow striking the first flexible barrier" loading="lazy"><figcaption><span class="en">1st barrier · impact</span><span class="ko">1차 방호시설 · 충돌</span></figcaption></figure>
-        <figure><img src="images/gb2026-barrier2-before.jpg" alt="Second flexible barrier further down the gully before the debris flow" loading="lazy"><figcaption><span class="en">2nd barrier · before</span><span class="ko">2차 방호시설 · 실험 전</span></figcaption></figure>
-        <figure><img src="images/gb2026-barrier2-impact.jpg" alt="Debris flow reaching the second flexible barrier" loading="lazy"><figcaption><span class="en">2nd barrier · impact</span><span class="ko">2차 방호시설 · 충돌</span></figcaption></figure>
-      </div>
-      <div class="feat-body">
-        <ul class="facts">
-          <li><b>824 m</b><span class="en">natural gully</span><span class="ko">자연계곡 길이</span></li>
-          <li><b>600 m³</b><span class="en">release tank capacity</span><span class="ko">발생시설 용량</span></li>
-          <li><b>250 + 200 m³</b><span class="en">soil + water released</span><span class="ko">토사 + 물</span></li>
-          <li><b>89</b><span class="en">seismic sensors (NGI)</span><span class="ko">지진파 센서 (NGI)</span></li>
-        </ul>
-        <div>
-          <p><span class="en">Flow velocity, flow depth and impact forces were measured with high-speed cameras, drones, ultrasonic sensors and load cells, and LiDAR surveys before and after the test captured erosion and deposition in the gully. NGI installed 89 seismic sensors along the channel to record the ground vibration generated as the flow travelled and struck the barriers.</span><span class="ko">고속카메라, 드론, 초음파 센서, 하중 센서로 토석류의 흐름속도·흐름깊이·충격력을 측정하고, 실험 전·후 LiDAR 측량으로 계곡부 침식·퇴적 분석용 지형자료를 확보했습니다. NGI는 실험수로 주변에 지진파 계측 센서 89개를 설치해 토석류 이동과 구조물 충돌 과정에서 발생하는 지반진동을 측정했습니다.</span></p>
-          <p><span class="en">Next, we will use the data to clarify debris-flow dynamics and impact mechanisms and to quantify the energy reduction of multi-stage barriers.</span><span class="ko">향후 확보된 자료로 토석류의 유동·충격 메커니즘을 규명하고 다단 방호시설의 에너지 저감 효과를 분석할 계획입니다.</span></p>
-          <p class="links"><a href="https://www.ngi.no/en/news/studying-natural-hazard-experiment-at-full-scale-in-south-korea/" target="_blank" rel="noopener"><span class="en">NGI news: Studying natural hazard experiment at full scale in South Korea ↗</span><span class="ko">NGI 기사: Studying natural hazard experiment at full scale in South Korea ↗</span></a></p>
-        </div>
-      </div>
-    </article>
-  </div>
-</section>
-
 <!-- RESEARCH -->
-<section class="band" id="research">
+<section class="band dark alt" id="research">
   <div class="wrap">
     <h2><span class="en">Research areas</span><span class="ko">연구분야</span></h2>
     <div class="areas">
@@ -536,24 +425,43 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
       <div class="area"><h3><span class="en">Frozen Ground Engineering</span><span class="ko">동토공학</span></h3><p><span class="en">Thermo-mechanical behavior of frozen soils under temperature variation, including frost-heave mechanisms and frost damage in road tunnels.</span><span class="ko">온도 변화에 따른 동토의 역학적 거동과 동상 특성, 한랭지역 도로터널의 동결피해를 연구합니다.</span></p></div>
       <div class="area"><h3><span class="en">Monitoring &amp; Smart Construction</span><span class="ko">정보화시공(계측관리)</span></h3><p><span class="en">Field instrumentation and data-driven evaluation and prediction of ground and structural behavior.</span><span class="ko">현장 계측 시스템 운영과 계측 데이터를 활용한 지반·구조물 거동 평가 및 예측을 수행합니다.</span></p></div>
     </div>
+  </div>
+</section>
 
-    <div class="spot">
-      <div class="spot-txt">
-        <p class="k"><span class="en">Research spotlight · AI</span><span class="ko">연구 하이라이트 · AI</span></p>
-        <h3><span class="en">Subsurface Grout Imaging via ERT and Neural Networks</span><span class="ko">전기비저항과 인공신경망을 활용한 지중 그라우트 형상 추정</span></h3>
-        <p><span class="en">Because grouted zones are buried underground, direct inspection is impractical. We acquire cross-hole electrical resistivity tomography (ERT) data around grouted bulbs and perform inversion using a feed-forward back-propagation neural network (FBNN) that maps apparent resistivity and coordinates to true resistivity. In laboratory tests with conductive grout, the FBNN reduced inversion error by 15–18% compared with conventional methods.</span><span class="ko">그라우팅은 지중에 시공되므로 시공 형상을 직접 확인하기 어렵습니다. 시추공 간 전기비저항 토모그래피(ERT)로 그라우트 구근 주변을 계측하고, 겉보기 비저항과 위치 정보를 입력해 실제 비저항을 추정하는 순전파-역전파 신경망(FBNN)으로 역해석했습니다. 전도성 그라우트 실내시험 결과, FBNN은 기존 역해석 기법 대비 오차를 약 15–18% 줄였습니다.</span></p>
-        <p class="src">K.T. Chhun, S.I. Woo, C.-Y. Yune · <i>Science Progress</i> 105(1), 2022 · <a href="https://doi.org/10.1177/00368504221075465">DOI</a> · CC BY-NC</p>
+<!-- APPROACH -->
+<section class="band dark methods" id="approach">
+  <div class="wrap">
+    <h2><span class="en">Research Approach</span><span class="ko">연구 방법</span></h2>
+    <div class="ms">
+    <div class="m">
+      <div class="pic"><img src="images/flume-baffles.jpg" alt="Large flume with an array of cylindrical baffles" loading="lazy"></div>
+      <div>
+        <h3><span class="en">From Laboratory Flumes to a Natural Gully</span><span class="ko">실내 수로에서 자연 계곡 실규모 검증까지</span></h3>
+        <p><span class="en">Our flume experiments isolate granular and two-phase flows, boulder entrainment, and erodible beds under controlled conditions. Findings are then validated at our full-scale test site in Jinbu, Gangwon Province, where UAV-LiDAR, terrestrial LiDAR, and handheld scanning quantify erosion and deposition volumes.</span><span class="ko">실내 수로 실험으로 입상류·2상 유동, 거석 연행, 침식성 바닥 조건을 통제된 환경에서 분석합니다. 도출된 결과는 강원도 진부의 실규모 실험장에서 자연 계곡을 대상으로 검증하며, 드론·지상 LiDAR와 핸드 스캐너로 침식과 퇴적량을 정밀하게 계측합니다.</span></p>
       </div>
-      <div class="spot-figs">
-        <figure><img src="images/ert-grout-comparison.jpg" alt="Grouted bulb test: real test model, conventional inversion result and FBNN result" loading="lazy"><figcaption><span class="en">Grouted bulb with 3% conductive additive: (a) real test model, (b) conventional inversion, (c) FBNN</span><span class="ko">전도성 재료 3% 그라우트 구근: (a) 실제 시험 모형, (b) 기존 역해석, (c) FBNN</span></figcaption></figure>
-        <figure><img src="images/ert-fbnn-schematic.jpg" alt="FBNN with apparent resistivity, x and z location as inputs and true resistivity as output" loading="lazy"><figcaption><span class="en">FBNN: apparent resistivity and location in, true resistivity out</span><span class="ko">FBNN 구조: 겉보기 비저항·위치 입력 → 실제 비저항 출력</span></figcaption></figure>
+    </div>
+
+    <div class="m">
+      <div class="pic"><img src="images/field-ringnet.jpg" alt="Flexible ring-net barrier installed across the natural gully at Jinbu" loading="lazy"></div>
+      <div>
+        <h3><span class="en">Debris-Flow Countermeasures and Impact Testing</span><span class="ko">토석류 대책구조물 설계 및 성능 평가</span></h3>
+        <p><span class="en">We evaluate cylindrical baffles, rigid barriers, flexible ring nets, and hybrid systems by measuring impact forces and energy dissipation. Scaled 3D-printed ring-net models are tested in the laboratory prior to full-scale field validation, with several designs registered as patents.</span><span class="ko">원통형 배플, 강성 방호벽, 유연 링네트 및 이를 결합한 복합 방호 시스템의 충격력과 에너지 소산 성능을 계측합니다. 3D 프린팅 링네트 모형으로 실내 검증을 거친 뒤 현장 실규모 실험으로 성능을 확인하며, 다수의 설계가 특허로 등록되었습니다.</span></p>
       </div>
+    </div>
+
+    <div class="m">
+      <div class="pic fig"><img src="images/geo-mesh-ann.jpg" alt="Finite element mesh of a borehole heat exchanger and an artificial neural network diagram" loading="lazy"></div>
+      <div>
+        <h3><span class="en">Energy Geotechnics and Data-Driven Analysis</span><span class="ko">에너지 지반공학과 데이터 기반 해석</span></h3>
+        <p><span class="en">We analyze shallow geothermal systems and energy piles using multiphysics modeling, and apply artificial neural networks to predict undisturbed ground temperature and invert electrical resistivity tomography data. This work runs alongside ongoing research on soft-ground consolidation, frozen ground, and field monitoring.</span><span class="ko">저심도 지열 시스템과 에너지 파일을 다중물리 해석으로 분석하고, 인공신경망을 활용해 지중온도 예측과 전기비저항 탐사 역해석을 수행합니다. 이와 함께 연약지반 압밀, 동토, 계측관리 연구도 지속적으로 진행하고 있습니다.</span></p>
+      </div>
+    </div>
     </div>
   </div>
 </section>
 
 <!-- GALLERY -->
-<section class="band" id="gallery" style="padding-top:0">
+<section class="band dark join-up" id="gallery">
   <div class="wrap">
     <h2><span class="en">Inside our research</span><span class="ko">연구 현장</span></h2>
     <div class="gal">
@@ -567,16 +475,32 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
   </div>
 </section>
 
+<!-- SPOTLIGHT -->
+<section class="band light" id="spotlight">
+  <div class="wrap">
+    <div class="spot">
+      <div class="spot-txt">
+        <p class="k"><span class="en">Research spotlight · AI</span><span class="ko">연구 하이라이트 · AI</span></p>
+        <h2><span class="en">Subsurface Grout Imaging via ERT and Neural Networks</span><span class="ko">전기비저항과 인공신경망을 활용한 지중 그라우트 형상 추정</span></h2>
+        <p><span class="en">Because grouted zones are buried underground, direct inspection is impractical. We acquire cross-hole electrical resistivity tomography (ERT) data around grouted bulbs and perform inversion using a feed-forward back-propagation neural network (FBNN) that maps apparent resistivity and coordinates to true resistivity. In laboratory tests with conductive grout, the FBNN reduced inversion error by 15–18% compared with conventional methods.</span><span class="ko">그라우팅은 지중에 시공되므로 시공 형상을 직접 확인하기 어렵습니다. 시추공 간 전기비저항 토모그래피(ERT)로 그라우트 구근 주변을 계측하고, 겉보기 비저항과 위치 정보를 입력해 실제 비저항을 추정하는 순전파-역전파 신경망(FBNN)으로 역해석했습니다. 전도성 그라우트 실내시험 결과, FBNN은 기존 역해석 기법 대비 오차를 약 15–18% 줄였습니다.</span></p>
+        <p class="src">K.T. Chhun, S.I. Woo, C.-Y. Yune · <i>Science Progress</i> 105(1), 2022 · <a href="https://doi.org/10.1177/00368504221075465">DOI</a> · CC BY-NC</p>
+      </div>
+      <div class="spot-figs">
+        <figure><img src="images/ert-grout-comparison.jpg" alt="Grouted bulb test: real test model, conventional inversion result and FBNN result" loading="lazy"><figcaption><span class="en">Grouted bulb with 3% conductive additive: (a) real test model, (b) conventional inversion, (c) FBNN</span><span class="ko">전도성 재료 3% 그라우트 구근: (a) 실제 시험 모형, (b) 기존 역해석, (c) FBNN</span></figcaption></figure>
+        <figure><img src="images/ert-fbnn-schematic.jpg" alt="FBNN with apparent resistivity, x and z location as inputs and true resistivity as output" loading="lazy"><figcaption><span class="en">FBNN: apparent resistivity and location in, true resistivity out</span><span class="ko">FBNN 구조: 겉보기 비저항·위치 입력 → 실제 비저항 출력</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- FIELD -->
-<section class="band field" id="field">
+<section class="band dark field" id="field">
   <img class="photo" src="images/jinbu-site-drone.jpg" alt="Drone view of the Jinbu real-scale debris flow test site in autumn" loading="lazy">
   <p class="cap"><span class="en">Drone view of the Jinbu real-scale test site</span><span class="ko">진부 실규모 실험장 드론 사진</span></p>
   <div class="wrap">
-    <div>
-      <p class="huge"><span class="en">Full-Scale Testing</span><span class="ko">실규모 실험</span></p>
-      <h2 style="margin-top:14px"><span class="en">Jinbu Natural Gully Test Facility</span><span class="ko">진부 자연 계곡 실규모 실험장</span></h2>
-    </div>
-    <div>
+    <div class="in">
+      <p class="k"><span class="en">Full-scale testing</span><span class="ko">실규모 실험</span></p>
+      <h2><span class="en">Jinbu Natural Gully Test Facility</span><span class="ko">진부 자연 계곡 실규모 실험장</span></h2>
       <p><span class="en">At our field test facility in Jinbu, Gangwon Province, we conduct full-scale debris-flow experiments in a natural gully to measure erosion, entrainment, deposition, and dynamic loads on countermeasure structures.</span><span class="ko">강원도 진부 자연 계곡 실험장에서 실규모 토석류 실험을 수행하며, 유동 과정의 침식·연행·퇴적 특성과 대책구조물에 작용하는 동적 하중을 계측합니다.</span></p>
       <ul>
         <li><span class="en">Full-scale testing of hybrid baffle–flexible barrier systems</span><span class="ko">배플–유연 방호벽 복합 시스템의 실규모 성능 검증</span></li>
@@ -588,8 +512,96 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
   </div>
 </section>
 
+<!-- 2026 EXPERIMENT -->
+<section class="band dark feat" id="gb2026">
+  <div class="wrap">
+    <div class="feat-head">
+      <div>
+        <p class="k"><time datetime="2026-10-14"><span class="en">14 October 2026</span><span class="ko">2026년 10월 14일</span></time> · <span class="en">Jinbu full-scale test site</span><span class="ko">진부 실규모 실험장</span></p>
+        <h2><span class="en">Full-scale debris-flow barrier test with Geobrugg and NGI</span><span class="ko">Geobrugg·NGI와 실규모 토석류 방재시설 성능평가 실험 성공</span></h2>
+      </div>
+        <p><span class="en">Together with Geobrugg (Switzerland) and the Norwegian Geotechnical Institute (NGI), we reproduced a full-scale debris flow in the natural gully at our Jinbu facility and evaluated the energy reduction and protective performance of two flexible barriers installed in series.</span><span class="ko">스위스 방재 전문기업 Geobrugg, 노르웨이 지반공학연구소(NGI)와 함께 진부 실험장의 자연계곡에서 실규모 토석류를 재현하고, 계곡부에 연속 설치한 두 개의 유연성 방호시설(Flexible barrier)의 에너지 저감 효과와 방재성능을 평가했습니다.</span></p>
+      </div>
+      <div class="feat-pics">
+        <figure><img src="images/gb2026-barrier1-before.jpg" alt="First flexible barrier in the gully before the debris flow" loading="lazy"><figcaption><span class="en">1st barrier · before</span><span class="ko">1차 방호시설 · 실험 전</span></figcaption></figure>
+        <figure><img src="images/gb2026-barrier1-impact.jpg" alt="Debris flow striking the first flexible barrier" loading="lazy"><figcaption><span class="en">1st barrier · impact</span><span class="ko">1차 방호시설 · 충돌</span></figcaption></figure>
+        <figure><img src="images/gb2026-barrier2-before.jpg" alt="Second flexible barrier further down the gully before the debris flow" loading="lazy"><figcaption><span class="en">2nd barrier · before</span><span class="ko">2차 방호시설 · 실험 전</span></figcaption></figure>
+        <figure><img src="images/gb2026-barrier2-impact.jpg" alt="Debris flow reaching the second flexible barrier" loading="lazy"><figcaption><span class="en">2nd barrier · impact</span><span class="ko">2차 방호시설 · 충돌</span></figcaption></figure>
+      </div>
+        <ul class="facts">
+          <li><b>824 m</b><span class="en">natural gully</span><span class="ko">자연계곡 길이</span></li>
+          <li><b>600 m³</b><span class="en">release tank capacity</span><span class="ko">발생시설 용량</span></li>
+          <li><b>250 + 200 m³</b><span class="en">soil + water released</span><span class="ko">토사 + 물</span></li>
+          <li><b>89</b><span class="en">seismic sensors (NGI)</span><span class="ko">지진파 센서 (NGI)</span></li>
+        </ul>
+    <div class="feat-body">
+          <p><span class="en">Flow velocity, flow depth and impact forces were measured with high-speed cameras, drones, ultrasonic sensors and load cells, and LiDAR surveys before and after the test captured erosion and deposition in the gully. NGI installed 89 seismic sensors along the channel to record the ground vibration generated as the flow travelled and struck the barriers.</span><span class="ko">고속카메라, 드론, 초음파 센서, 하중 센서로 토석류의 흐름속도·흐름깊이·충격력을 측정하고, 실험 전·후 LiDAR 측량으로 계곡부 침식·퇴적 분석용 지형자료를 확보했습니다. NGI는 실험수로 주변에 지진파 계측 센서 89개를 설치해 토석류 이동과 구조물 충돌 과정에서 발생하는 지반진동을 측정했습니다.</span></p>
+      <div>
+          <p><span class="en">Next, we will use the data to clarify debris-flow dynamics and impact mechanisms and to quantify the energy reduction of multi-stage barriers.</span><span class="ko">향후 확보된 자료로 토석류의 유동·충격 메커니즘을 규명하고 다단 방호시설의 에너지 저감 효과를 분석할 계획입니다.</span></p>
+          <p class="links"><a href="https://www.ngi.no/en/news/studying-natural-hazard-experiment-at-full-scale-in-south-korea/" target="_blank" rel="noopener"><span class="en">NGI news: Studying natural hazard experiment at full scale in South Korea ↗</span><span class="ko">NGI 기사: Studying natural hazard experiment at full scale in South Korea ↗</span></a></p>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="band dark join-up video" id="video">
+  <div class="wrap grid">
+    <div>
+      <p class="k"><span class="en">Field Video</span><span class="ko">현장 영상</span></p>
+      <h2><span class="en">Full-Scale Debris-Flow Barrier Test</span><span class="ko">자연 계곡 실규모 토석류 방호벽 실험</span></h2>
+      <p class="d"><span class="en">Joint field experiment with Geobrugg evaluating flexible barrier systems for debris-flow mitigation.</span><span class="ko">토석류 저감을 위한 유연 방호벽 시스템의 성능 검증을 위해 Geobrugg와 수행한 공동 현장실험 영상입니다.</span></p>
+      <a class="yt" href="https://www.youtube.com/watch?v=oPEbpvr_jCI"><span class="en">Watch on YouTube ↗</span><span class="ko">유튜브에서 보기 ↗</span></a>
+    </div>
+    <div class="frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/oPEbpvr_jCI?rel=0" title="EARTH Lab and Geobrugg joint research video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="band light news" id="news">
+  <div class="wrap">
+    <div class="head">
+      <h2><span class="en">News &amp; updates</span><span class="ko">연구실 소식</span></h2>
+      <div class="arrows"><button type="button" id="prev" aria-label="Previous">‹</button><button type="button" id="next" aria-label="Next">›</button></div>
+    </div>
+    <div class="track" id="track"></div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section class="band light alt" id="publications">
+  <div class="wrap">
+    <h2 style="margin-bottom:28px"><span class="en">Selected publications</span><span class="ko">주요 논문</span></h2>
+    <div class="year"><b>2026</b><ol>
+      <li class="pub"><div class="t">Effect of a hybrid baffle-flexible barrier system for debris flow mitigation: A real-scale investigation in a natural gully</div><div class="a">B.-J. Kim, W. Jang, T.-H. Kwon, S.-K. Choi, <strong>C.-Y. Yune</strong> · <span class="j">Engineering Geology</span> 371, 108879 · <a href="https://doi.org/10.1016/j.enggeo.2026.108879">DOI</a></div></li>
+    </ol></div>
+    <div class="year"><b>2025</b><ol>
+      <li class="pub"><div class="t">Multiscale numerical approach to assess impact forces on cylindrical barriers by debris flows</div><div class="a">W. Jang, H.-H. Lim, E. Cheon, T.-H. Kwon, <strong>C.-Y. Yune</strong>, B.-J. Kim, S.-K. Choi · <span class="j">Computers and Geotechnics</span> 188, 107605 · <a href="https://doi.org/10.1016/j.compgeo.2025.107605">DOI</a></div></li>
+      <li class="pub"><div class="t">Geospatial-based risk analysis of solar plants located in the mountainous region of Gangwon Province, South Korea</div><div class="a">M.D. Adhikari, S.-G. Yum, <strong>C.-Y. Yune</strong> · <span class="j">Renewable Energy</span> 251, 123408 · <a href="https://doi.org/10.1016/j.renene.2025.123408">DOI</a></div></li>
+      <li class="pub"><div class="t">Flume investigation of debris flow entrained boulders with cylindrical baffles and a rigid barrier</div><div class="a">B.-J. Kim, <strong>C.-Y. Yune</strong> · <span class="j">Engineering Geology</span> 344, 107836 · <a href="https://doi.org/10.1016/j.enggeo.2024.107836">DOI</a></div></li>
+    </ol></div>
+    <div class="year"><b>2024</b><ol>
+      <li class="pub"><div class="t">Prediction model of undisturbed ground temperature using artificial neural network (ANN) and multiple regressions approach</div><div class="a">M. King, B.-J. Kim, <strong>C.-Y. Yune</strong> · <span class="j">Geothermics</span> 119, 102945 · <a href="https://doi.org/10.1016/j.geothermics.2024.102945">DOI</a></div></li>
+    </ol></div>
+    <div class="year"><b>2023</b><ol>
+      <li class="pub"><div class="t">Real-scale experiment of debris flow in a natural gulley: key findings and lessons learned</div><div class="a"><strong>C.-Y. Yune</strong>, B.-J. Kim, K.-J. Jun, S.-D. Park, S.-W. Lee, G.-H. Kim, C.-W. Lee, J.-C. Paik · <span class="j">Landslides</span> 20, 2757–2774 · <a href="https://doi.org/10.1007/s10346-023-02134-3">DOI</a></div></li>
+      <li class="pub"><div class="t">Multi-scale flume investigation of the influence of cylindrical baffles on the mobility of landslide debris</div><div class="a">B.-J. Kim, C.E. Choi, <strong>C.-Y. Yune</strong> · <span class="j">Engineering Geology</span> 314, 107012 · <a href="https://doi.org/10.1016/j.enggeo.2023.107012">DOI</a></div></li>
+      <li class="pub"><div class="t">Evaluation of strength characteristics of cement-stabilized soil using electrical resistivity measurement</div><div class="a">K.T. Chhun, <strong>C.-Y. Yune</strong> · <span class="j">Geomechanics and Engineering</span> 33(3), 261–269 · <a href="https://doi.org/10.12989/gae.2023.33.3.261">DOI</a></div></li>
+    </ol></div>
+    <div class="year"><b>2022</b><ol>
+      <li class="pub"><div class="t">Flume investigation of cylindrical baffles on landslide debris energy dissipation</div><div class="a">B.-J. Kim, <strong>C.-Y. Yune</strong> · <span class="j">Landslides</span> · <a href="https://doi.org/10.1007/s10346-022-01945-0">DOI</a></div></li>
+      <li class="pub"><div class="t">Experimental study on the impact dynamics of cylindrical baffles with a rigid barrier against debris flows</div><div class="a">B.-J. Kim, D. Kim, <strong>C.-Y. Yune</strong> · <span class="j">Applied Sciences</span> 12(17), 8632 · <a href="https://doi.org/10.3390/app12178632">DOI</a></div></li>
+      <li class="pub"><div class="t">Inversion of 2D cross-hole electrical resistivity tomography data using artificial neural network</div><div class="a">K.T. Chhun, S.I. Woo, <strong>C.-Y. Yune</strong> · <span class="j">Science Progress</span> 105(1) · <a href="https://doi.org/10.1177/00368504221075465">DOI</a></div></li>
+      <li class="pub"><div class="t">Development of liquid soil stabilizer (Ca2+) to reduce long-term embankment settlement</div><div class="a">P. Kaothon, S.-H. Lee, Y.-T. Choi, <strong>C.-Y. Yune</strong> · <span class="j">Transportation Geotechnics</span> 37, 100887 · <a href="https://doi.org/10.1016/j.trgeo.2022.100887">DOI</a></div></li>
+    </ol></div>
+    <p class="note"><span class="en">Earlier international and domestic papers: </span><span class="ko">이전 국제·국내 논문: </span><a href="https://civil-gw.kangwon.ac.kr/civil/3089/subview.do"><span class="en">full publication list</span><span class="ko">전체 논문 목록</span></a></p>
+  </div>
+</section>
+
 <!-- PROJECTS -->
-<section class="band" id="projects">
+<section class="band light" id="projects">
   <div class="wrap">
     <h2><span class="en">Research projects</span><span class="ko">연구과제</span></h2>
     <div class="tl">
@@ -609,38 +621,8 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
   </div>
 </section>
 
-<!-- PUBLICATIONS -->
-<section class="band" id="publications" style="padding-top:0">
-  <div class="wrap">
-    <h2 style="margin-bottom:28px"><span class="en">Selected publications</span><span class="ko">주요 논문</span></h2>
-    <div class="year"><b>2026</b><ol>
-      <li class="pub"><div class="t">Effect of a hybrid baffle-flexible barrier system for debris flow mitigation: A real-scale investigation in a natural gully</div><div class="a"><span class="j">Engineering Geology</span></div></li>
-    </ol></div>
-    <div class="year"><b>2025</b><ol>
-      <li class="pub"><div class="t">Multiscale numerical approach to assess impact forces on cylindrical barriers by debris flows</div><div class="a"><span class="j">Computers and Geotechnics</span></div></li>
-      <li class="pub"><div class="t">Geospatial-Based Risk Analysis of Solar Plants Located in the Mountainous Region of Gangwon Province, South Korea</div><div class="a"><span class="j">Renewable Energy</span></div></li>
-      <li class="pub"><div class="t">Flume investigation of debris flow entrained boulders with cylindrical baffles and a rigid barrier</div><div class="a"><span class="j">Engineering Geology</span></div></li>
-    </ol></div>
-    <div class="year"><b>2024</b><ol>
-      <li class="pub"><div class="t">Prediction model of undisturbed ground temperature using artificial neural network (ANN) and multiple regressions approach</div><div class="a">M. King, B.-J. Kim, <strong>C.-Y. Yune</strong> · <span class="j">Geothermics</span> 119, 102945 · <a href="https://doi.org/10.1016/j.geothermics.2024.102945">DOI</a></div></li>
-    </ol></div>
-    <div class="year"><b>2023</b><ol>
-      <li class="pub"><div class="t">Real-scale experiment of debris flow in a natural gulley: key findings and lessons learned</div><div class="a"><strong>C.-Y. Yune</strong>, B.-J. Kim, K.-J. Jun, S.-D. Park, S.-W. Lee, G.-H. Kim, C.-W. Lee, J.-C. Paik · <span class="j">Landslides</span> 20, 2757–2774 · <a href="https://doi.org/10.1007/s10346-023-02134-3">DOI</a></div></li>
-      <li class="pub"><div class="t">Multi-scale flume investigation of the influence of cylindrical baffles on the mobility of landslide debris</div><div class="a">B.-J. Kim, C.E. Choi, <strong>C.-Y. Yune</strong> · <span class="j">Engineering Geology</span> 314, 107012 · <a href="https://doi.org/10.1016/j.enggeo.2023.107012">DOI</a></div></li>
-      <li class="pub"><div class="t">Evaluation of strength characteristics of cement-stabilized soil using electrical resistivity measurement</div><div class="a">K.T. Chhun, <strong>C.-Y. Yune</strong> · <span class="j">Geomechanics and Engineering</span> 33(3), 261–269 · <a href="https://doi.org/10.12989/gae.2023.33.3.261">DOI</a></div></li>
-    </ol></div>
-    <div class="year"><b>2022</b><ol>
-      <li class="pub"><div class="t">Flume investigation of cylindrical baffles on landslide debris energy dissipation</div><div class="a">B.-J. Kim, <strong>C.-Y. Yune</strong> · <span class="j">Landslides</span> · <a href="https://doi.org/10.1007/s10346-022-01945-0">DOI</a></div></li>
-      <li class="pub"><div class="t">Experimental study on the impact dynamics of cylindrical baffles with a rigid barrier against debris flows</div><div class="a">B.-J. Kim, D. Kim, <strong>C.-Y. Yune</strong> · <span class="j">Applied Sciences</span> 12(17), 8632 · <a href="https://doi.org/10.3390/app12178632">DOI</a></div></li>
-      <li class="pub"><div class="t">Inversion of 2D cross-hole electrical resistivity tomography data using artificial neural network</div><div class="a">K.T. Chhun, S.I. Woo, <strong>C.-Y. Yune</strong> · <span class="j">Science Progress</span> 105(1) · <a href="https://doi.org/10.1177/00368504221075465">DOI</a></div></li>
-      <li class="pub"><div class="t">Development of liquid soil stabilizer (Ca2+) to reduce long-term embankment settlement</div><div class="a">P. Kaothon, S.-H. Lee, Y.-T. Choi, <strong>C.-Y. Yune</strong> · <span class="j">Transportation Geotechnics</span> 37, 100887 · <a href="https://doi.org/10.1016/j.trgeo.2022.100887">DOI</a></div></li>
-    </ol></div>
-    <p class="note"><span class="en">Author lists for 2025–2026 papers to be added. Earlier international and domestic papers: </span><span class="ko">2025–2026년 논문 저자 목록은 추가 예정입니다. 이전 국제·국내 논문: </span><a href="https://civil-gw.kangwon.ac.kr/civil/3089/subview.do"><span class="en">full publication list</span><span class="ko">전체 논문 목록</span></a></p>
-  </div>
-</section>
-
 <!-- PATENTS & HONORS -->
-<section class="band" id="patents" style="padding-top:0">
+<section class="band light alt" id="patents">
   <div class="wrap">
     <h2><span class="en">Patents and honors</span><span class="ko">특허 및 수상</span></h2>
     <div class="two">
@@ -665,7 +647,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
 </section>
 
 <!-- FACILITIES -->
-<section class="band" id="facilities" style="padding-top:0">
+<section class="band light alt join-up" id="facilities">
   <div class="wrap">
     <h2><span class="en">Facilities and software</span><span class="ko">보유 장비 및 소프트웨어</span></h2>
     <div class="two">
@@ -695,20 +677,22 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
 </section>
 
 <!-- PEOPLE -->
-<section class="band" id="people" style="padding-top:0">
+<section class="band light" id="people">
   <div class="wrap">
     <h2><span class="en">Meet our team</span><span class="ko">구성원</span></h2>
-    <figure class="team-photo">
-      <img src="images/lab-group-2024.jpg" alt="EARTH Lab members at the KSCE 2024 Civil Expo" loading="lazy">
-      <figcaption><span class="en">EARTH Lab at the KSCE 2024 Civil Expo, ICC Jeju (October 2024)</span><span class="ko">대한토목학회 2024 CIVIL EXPO, 제주국제컨벤션센터 (2024년 10월)</span></figcaption>
-    </figure>
+    <div class="team">
     <div class="pi">
       <img class="av" src="images/pi-yune.jpg" alt="Prof. Chan-Young Yune" width="132" height="132">
       <div>
         <p class="role"><span class="en">Principal investigator</span><span class="ko">책임교수</span></p>
         <h3><span class="en">Prof. Chan-Young Yune</span><span class="ko">윤찬영 교수</span></h3>
-        <p><span class="en">Debris flows and mitigation structures, soft ground, numerical analysis, geotechnical investigation</span><span class="ko">토석류·대책구조물, 연약지반, 수치해석, 지반조사</span> · <a href="mailto:yune@kangwon.ac.kr">yune@kangwon.ac.kr</a></p>
+        <p><span class="en">Debris flows and mitigation structures, soft ground, numerical analysis, geotechnical investigation</span><span class="ko">토석류·대책구조물, 연약지반, 수치해석, 지반조사</span></p><p><a href="mailto:yune@kangwon.ac.kr">yune@kangwon.ac.kr</a></p>
       </div>
+    </div>
+    <figure class="team-photo">
+      <img src="images/lab-group-2024.jpg" alt="EARTH Lab members at the KSCE 2024 Civil Expo" loading="lazy">
+      <figcaption><span class="en">EARTH Lab at the KSCE 2024 Civil Expo, ICC Jeju (October 2024)</span><span class="ko">대한토목학회 2024 CIVIL EXPO, 제주국제컨벤션센터 (2024년 10월)</span></figcaption>
+    </figure>
     </div>
     <div class="groups">
       <div><h3><span class="en">Research professors</span><span class="ko">연구교수</span></h3><ul>
@@ -738,7 +722,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
 </section>
 
 <!-- OFFICE HOURS -->
-<section class="band office" id="office-hours">
+<section class="band dark" id="office-hours">
   <div class="wrap">
     <div class="oh">
       <div>
@@ -766,8 +750,10 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
 <section class="band join" id="join">
   <div class="wrap">
     <h2><span class="en">Join EARTH Lab</span><span class="ko">연구실 지원 안내</span></h2>
+    <div>
     <p><span class="en">We welcome prospective Ph.D. and integrated M.S.–Ph.D. students, postdoctoral researchers, and visiting scholars interested in debris flows, experimental geomechanics, energy geotechnics, and AI applications in geotechnics. Applicants eligible for the Global Korea Scholarship (GKS) or NRF Brain Pool program are especially encouraged to reach out. Please email a brief CV and a summary of your research interests.</span><span class="ko">토석류, 실험 지반역학, 에너지 지반공학, 지반 AI 분야에 관심 있는 박사과정·석박사통합과정 지원자, 박사후연구원, 방문연구자를 환영합니다. GKS(정부초청장학생) 및 Brain Pool 지원자도 적극 환영합니다. 간단한 이력서(CV)와 관심 연구 분야를 이메일로 보내주시기 바랍니다.</span></p>
     <a class="btn" href="mailto:yune@kangwon.ac.kr"><span class="en">Contact Us</span><span class="ko">지원 문의</span></a>
+    </div>
   </div>
 </section>
 
@@ -817,7 +803,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
     document.getElementById('booknote').hidden = true;
   }
 
-  const bgs = ['linear-gradient(150deg,#b8512b,#6b3346)','linear-gradient(150deg,#1f4d7a,#132a45)','linear-gradient(150deg,#6b3346,#1c2747)','linear-gradient(150deg,#8a6a45,#3a2418)'];
+  const koDate = d => { const m = 'JanFebMarAprMayJunJulAugSepOctNovDec'.indexOf(d.slice(0, 3)); return m < 0 ? d : d.slice(-4) + '년 ' + (m / 3 + 1) + '월'; };
   const news = [
     ['Dec 2026','img:images/gb2026-barrier2-impact.jpg','Our joint experiment featured by NGI','NGI, 공동 실규모 실험 소개','The Norwegian Geotechnical Institute published a news story on the October full-scale debris-flow experiment in Jinbu and its seismic monitoring.','노르웨이 지반공학연구소(NGI)가 10월 진부 실규모 토석류 실험과 지진파 계측 내용을 공식 홈페이지에 소개했습니다.','https://www.ngi.no/en/news/studying-natural-hazard-experiment-at-full-scale-in-south-korea/'],
     ['Oct 2026','img:images/gb2026-release-drone.jpg','Full-scale barrier test with Geobrugg and NGI','Geobrugg·NGI와 실규모 방호시설 실험 성공','On 14 October we released about 450 m³ of soil and water down the Jinbu gully to test two flexible barriers in series.','10월 14일 진부 실험장에서 토사·물 약 450 m³로 토석류를 발생시켜 연속 설치한 유연 방호시설 2기의 성능을 평가했습니다.','#gb2026'],
@@ -825,11 +811,11 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
     ['2025','img:images/sim-baffles.jpg','Three papers across three journals','세 저널에 논문 세 편 게재','Impact forces on cylindrical barriers (Computers and Geotechnics), boulder-laden flows (Engineering Geology) and solar-plant risk in Gangwon (Renewable Energy).','원통형 구조물 충격력(Computers and Geotechnics), 거석 연행 토석류(Engineering Geology), 강원 산지 태양광 위험도(Renewable Energy).'],
     ['2023','img:images/field-release-tank.jpg','Real-scale debris flow test in Landslides','실규모 토석류 실험 논문 Landslides 게재','Key findings and lessons learned from releasing a debris flow down a natural gully.','자연 계곡에서 수행한 실규모 토석류 실험의 핵심 결과와 교훈을 정리했습니다.'],
     ['2023','book','Sejong Book selection','세종도서 학술부문 선정','Our PI\'s book on slope stability design theory and practical analysis was selected as a Sejong Book and an Outstanding Academic Book.','「사면안정 설계이론 및 실무해석」이 세종도서 학술부문과 우수학술도서로 선정되었습니다.'],
-    ['2023','flow','New NRF project on debris flow–structure interaction','토석류-대책구조물 상호작용 연구 착수','A five-year National Research Foundation project on real-scale experiments and risk assessment started in June 2023.','지반 침식·연행을 고려한 실증 실험과 리스크 평가에 관한 한국연구재단 5년 과제를 2023년 6월 시작했습니다.'],
+    ['2023','img:images/field-ringnet.jpg','New NRF project on debris flow–structure interaction','토석류-대책구조물 상호작용 연구 착수','A five-year National Research Foundation project on real-scale experiments and risk assessment started in June 2023.','지반 침식·연행을 고려한 실증 실험과 리스크 평가에 관한 한국연구재단 5년 과제를 2023년 6월 시작했습니다.'],
     ['2021','medal','Commendation from the Minister of the Interior and Safety','행정안전부장관 표창','Our PI received a commendation from the Minister of the Interior and Safety.','윤찬영 교수가 행정안전부장관 표창을 받았습니다.']
   ];
   document.getElementById('track').innerHTML = news.map(([y, ic, te, tk, de, dk, link], i) =>
-    `<article class="card-n"><div class="thumb" style="background:${bgs[i % bgs.length]}">${ic.startsWith('img:') ? `<img src="${esc(ic.slice(4))}" alt="" loading="lazy">` : icons[ic]}</div><time>${esc(y)}</time><h3><span class="en">${esc(te)}</span><span class="ko">${esc(tk)}</span></h3><p><span class="en">${esc(de)}</span><span class="ko">${esc(dk)}</span></p>${link ? `<a class="more" href="${esc(link)}"${link.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}><span class="en">${link.startsWith('http') ? 'Read on NGI ↗' : 'More below ↓'}</span><span class="ko">${link.startsWith('http') ? 'NGI 기사 보기 ↗' : '자세히 보기 ↓'}</span></a>` : ''}</article>`).join('');
+    `<article class="card-n"><div class="thumb">${ic.startsWith('img:') ? `<img src="${esc(ic.slice(4))}" alt="" loading="lazy">` : icons[ic]}</div><time><span class="en">${esc(y)}</span><span class="ko">${esc(koDate(y))}</span></time><h3><span class="en">${esc(te)}</span><span class="ko">${esc(tk)}</span></h3><p><span class="en">${esc(de)}</span><span class="ko">${esc(dk)}</span></p>${link ? `<a class="more" href="${esc(link)}"${link.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}><span class="en">${link.startsWith('http') ? 'Read on NGI ↗' : 'See the experiment'}</span><span class="ko">${link.startsWith('http') ? 'NGI 기사 보기 ↗' : '실험 내용 보기'}</span></a>` : ''}</article>`).join('');
   const track = document.getElementById('track');
   const step = d => track.scrollBy({left: d * (track.firstElementChild.offsetWidth + 24), behavior: 'smooth'});
   document.getElementById('prev').addEventListener('click', () => step(-1));
@@ -960,6 +946,13 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--accent);padding-top:18p
   const onScroll = () => head.classList.toggle('solid', scrollY > 60);
   addEventListener('scroll', onScroll, {passive: true});
   onScroll();
+  // Mark the menu item of the section being read.
+  const links = [...document.querySelectorAll('.topnav a')];
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    const l = links.find(a => a.hash === '#' + e.target.id);
+    if (l) e.isIntersecting ? l.setAttribute('aria-current', 'true') : l.removeAttribute('aria-current');
+  }), {rootMargin: '-45% 0px -54% 0px'});
+  links.forEach(a => spy.observe(document.querySelector(a.hash)));
 }
 </script>
 </body>
