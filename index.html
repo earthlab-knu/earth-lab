@@ -13,8 +13,10 @@
 <meta property="og:description" content="Energy, AI, Resilience, Testing & Hazards in Geotechnics. From laboratory flumes to full-scale mountain gullies.">
 <meta property="og:image" content="https://earthlab-knu.github.io/earth-lab/images/hero-poster.jpg">
 
-<!-- Crisp SVG Favicon (high legibility at 16x16 & 32x32) -->
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1726'/%3E%3Cpath d='M16 14h32v10H27v7h18v10H27v9h21v10H16V14z' fill='%23ffffff'/%3E%3Cpath d='M16 48c10-6 20-2 32-8v10H16v-2z' fill='%23e2622f'/%3E%3Cpath d='M16 24c12-4 20-10 32-10v10H16z' fill='%23e2622f'/%3E%3C/svg%3E">
+<link rel="icon" href="favicon-192.png?v=3" type="image/png" sizes="192x192">
+<link rel="icon" href="favicon-32.png?v=3" type="image/png" sizes="32x32">
+<link rel="icon" href="favicon.ico?v=3" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -615,6 +617,40 @@ footer nav a{font:500 15.5px/1.6 "Plus Jakarta Sans","Noto Sans KR",sans-serif;c
 footer nav a:hover{color:var(--accent)}
 footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;font-size:13px;color:#78899d}
 @media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* October 2026 full-scale experiment */
+.feat-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px clamp(28px,5vw,64px);align-items:end}
+.feat h2{font-size:clamp(25px,2.8vw,36px)}
+.feat p{color:var(--muted);font-size:15.5px}
+.feat-pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:32px 0}
+.feat-pics figure{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.feat-pics img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}
+.feat-pics figcaption{padding:10px 16px 12px;font-size:14px;color:var(--muted)}
+.facts{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.facts li{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:18px;font-size:14px;color:var(--muted)}
+.facts b{display:block;font:700 clamp(20px,2.1vw,26px)/1.2 "Space Grotesk",sans-serif;color:#fff;margin-bottom:4px}
+.feat-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px clamp(28px,5vw,64px)}
+.feat .links{margin-top:12px}
+.feat .links a,.card-n .more{color:var(--accent);font-weight:600;font-size:14.5px;text-decoration:none}
+.feat .links a:hover,.card-n .more:hover{text-decoration:underline}
+.card-n .more{display:inline-block;margin-top:10px}
+@media(max-width:800px){.feat-head,.feat-body{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.feat-pics{grid-template-columns:minmax(0,1fr)}}
+
+/* lab photo */
+img.av{object-fit:cover;display:block}
+.team-photo{margin:22px 0 0;background:var(--bg2);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.team-photo img{width:100%;height:auto;display:block}
+.team-photo figcaption{padding:12px 18px 14px;font-size:14px;color:var(--muted)}
+.people-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:stretch}
+.people-top .pi{grid-template-columns:minmax(0,1fr);align-content:center;gap:18px}
+.people-top .team-photo{margin:0}
+@media(max-width:860px){.people-top{grid-template-columns:minmax(0,1fr)}}
+
+/* small display fixes */
+.fac-tags span span{padding:0;border:0;background:none;color:inherit}
+.list li div span{white-space:normal;font:inherit;color:inherit}
+[data-lang=ko] h1,[data-lang=ko] h2,[data-lang=ko] h3,[data-lang=ko] .big{font-family:"Noto Sans KR","Space Grotesk",sans-serif}
 </style>
 </head>
 <body>
@@ -622,21 +658,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
 <header id="top">
   <div class="wrap">
     <a class="logo" href="#home" aria-label="EARTH Lab home">
-      <svg viewBox="0 0 100 100" aria-hidden="true">
-        <defs>
-          <clipPath id="lc"><circle cx="50" cy="50" r="46"/></clipPath>
-          <linearGradient id="lsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#142642"/><stop offset="1" stop-color="#4e2c3d"/></linearGradient>
-        </defs>
-        <circle cx="50" cy="50" r="48" fill="#0b1726" stroke="#ffffffcc" stroke-width="2"/>
-        <g clip-path="url(#lc)">
-          <rect width="100" height="100" fill="url(#lsky)"/>
-          <circle cx="70" cy="34" r="9" fill="#f2b07a"/>
-          <path d="M0,62 L22,40 L38,54 L56,30 L76,50 L100,38 V100 H0Z" fill="#c45a32"/>
-          <path d="M0,74 C20,64 34,70 50,62 C64,56 80,64 100,58 V100 H0Z" fill="#7a3a2c"/>
-          <path d="M52,34 C48,52 40,66 30,100 H46 C50,80 54,62 56,46Z" fill="#e8a36a"/>
-          <path d="M14,90 q6,-6 12,0 t12,0 t12,0" stroke="#f2b07a" stroke-width="2.4" fill="none"/>
-        </g>
-      </svg>
+      <svg viewBox="3 2 58 60" aria-hidden="true"><path d="M32 3 60 18 32 33 4 18Z" fill="#f1f4f7"/><path d="M4 23.500 32 38.500 60 23.500V31.500L32 46.500 4 31.500Z" fill="#9db0c6"/><path d="M4 37 32 52 60 37V46L32 61 4 46Z" fill="#ee7a4b"/><path d="M18 18 32 11 46 18 32 25Z" fill="none" stroke="#0b1726" stroke-width="2.500"/><g fill="#0b1726"><ellipse cx="18" cy="18" rx="4.200" ry="3"/><ellipse cx="46" cy="18" rx="4.200" ry="3"/><ellipse cx="32" cy="25" rx="4.200" ry="3"/></g><ellipse cx="32" cy="11" rx="4.800" ry="3.400" fill="#ee7a4b"/></svg>
       <span>
         <b>EARTH LAB</b>
         <small><span class="en">Kangwon National University · Gangneung</span><span class="ko">강원대학교 강릉캠퍼스 지반재해·에너지 연구실</span></small>
@@ -666,8 +688,8 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
     <a href="#outputs"><span class="en">Publications &amp; Projects</span><span class="ko">논문·과제·특허</span></a>
     <a href="#facilities"><span class="en">Facilities</span><span class="ko">보유 장비</span></a>
     <a href="#people"><span class="en">People</span><span class="ko">구성원</span></a>
-    <a href="#office-hours"><span class="en">Office Hours</span><span class="ko">오피스 아워</span></a>
-    <a href="#join"><span class="en">Join EARTH Lab</span><span class="ko">연구실 지원</span></a>
+    <a href="#office-hours"><span class="en">Office Hours</span><span class="ko">오피스아워</span></a>
+    <a class="en" href="#join"><span class="en">Join EARTH Lab</span><span class="ko">연구실 지원</span></a>
   </nav>
 </div>
 
@@ -864,6 +886,38 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
   </div>
 </section>
 
+<!-- October 2026 experiment -->
+<section class="band dark2 feat" id="gb2026">
+  <div class="wrap">
+    <div class="feat-head">
+      <div>
+        <span class="eyebrow"><time datetime="2026-10-14"><span class="en">14 October 2026</span><span class="ko">2026년 10월 14일</span></time> · <span class="en">Jinbu full-scale test site</span><span class="ko">진부 실규모 실험장</span></span>
+        <h2><span class="en">Full-scale debris-flow barrier test with Geobrugg and NGI</span><span class="ko">Geobrugg·NGI와 실규모 토석류 방재시설 성능평가 실험 성공</span></h2>
+      </div>
+        <p><span class="en">Together with Geobrugg (Switzerland) and the Norwegian Geotechnical Institute (NGI), we reproduced a full-scale debris flow in the natural gully at our Jinbu facility and evaluated the energy reduction and protective performance of two flexible barriers installed in series.</span><span class="ko">스위스 방재 전문기업 Geobrugg, 노르웨이 지반공학연구소(NGI)와 함께 진부 실험장의 자연계곡에서 실규모 토석류를 재현하고, 계곡부에 연속 설치한 두 개의 유연성 방호시설(Flexible barrier)의 에너지 저감 효과와 방재성능을 평가했습니다.</span></p>
+      </div>
+      <div class="feat-pics">
+        <figure><img src="images/gb2026-barrier1-before.jpg" alt="First flexible barrier in the gully before the debris flow" loading="lazy"><figcaption><span class="en">1st barrier · before</span><span class="ko">1차 방호시설 · 실험 전</span></figcaption></figure>
+        <figure><img src="images/gb2026-barrier1-impact.jpg" alt="Debris flow striking the first flexible barrier" loading="lazy"><figcaption><span class="en">1st barrier · impact</span><span class="ko">1차 방호시설 · 충돌</span></figcaption></figure>
+        <figure><img src="images/gb2026-barrier2-before.jpg" alt="Second flexible barrier further down the gully before the debris flow" loading="lazy"><figcaption><span class="en">2nd barrier · before</span><span class="ko">2차 방호시설 · 실험 전</span></figcaption></figure>
+        <figure><img src="images/gb2026-barrier2-impact.jpg" alt="Debris flow reaching the second flexible barrier" loading="lazy"><figcaption><span class="en">2nd barrier · impact</span><span class="ko">2차 방호시설 · 충돌</span></figcaption></figure>
+      </div>
+        <ul class="facts">
+          <li><b>824 m</b><span class="en">natural gully</span><span class="ko">자연계곡 길이</span></li>
+          <li><b>600 m³</b><span class="en">release tank capacity</span><span class="ko">발생시설 용량</span></li>
+          <li><b>250 + 200 m³</b><span class="en">soil + water released</span><span class="ko">토사 + 물</span></li>
+          <li><b>89</b><span class="en">seismic sensors (NGI)</span><span class="ko">지진파 센서 (NGI)</span></li>
+        </ul>
+    <div class="feat-body">
+          <p><span class="en">Flow velocity, flow depth and impact forces were measured with high-speed cameras, drones, ultrasonic sensors and load cells, and LiDAR surveys before and after the test captured erosion and deposition in the gully. NGI installed 89 seismic sensors along the channel to record the ground vibration generated as the flow travelled and struck the barriers.</span><span class="ko">고속카메라, 드론, 초음파 센서, 하중 센서로 토석류의 흐름속도·흐름깊이·충격력을 측정하고, 실험 전·후 LiDAR 측량으로 계곡부 침식·퇴적 분석용 지형자료를 확보했습니다. NGI는 실험수로 주변에 지진파 계측 센서 89개를 설치해 토석류 이동과 구조물 충돌 과정에서 발생하는 지반진동을 측정했습니다.</span></p>
+      <div>
+          <p><span class="en">Next, we will use the data to clarify debris-flow dynamics and impact mechanisms and to quantify the energy reduction of multi-stage barriers.</span><span class="ko">향후 확보된 자료로 토석류의 유동·충격 메커니즘을 규명하고 다단 방호시설의 에너지 저감 효과를 분석할 계획입니다.</span></p>
+          <p class="links"><a href="https://www.ngi.no/en/news/studying-natural-hazard-experiment-at-full-scale-in-south-korea/" target="_blank" rel="noopener"><span class="en">NGI news: Studying natural hazard experiment at full scale in South Korea ↗</span><span class="ko">NGI 기사: Studying natural hazard experiment at full scale in South Korea ↗</span></a></p>
+        </div>
+    </div>
+  </div>
+</section>
+
 <!-- 5. RESEARCH OUTPUTS (Light Band with Tab UI) -->
 <section class="band light" id="outputs">
   <div class="wrap">
@@ -881,12 +935,12 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
     <!-- TAB 1: PUBLICATIONS -->
     <div class="tab-panel" id="panel-pub" role="tabpanel" aria-labelledby="tab-pub">
       <div class="year"><b>2026</b><ol>
-        <li class="pub"><div class="t">Effect of a hybrid baffle-flexible barrier system for debris flow mitigation: A real-scale investigation in a natural gully</div><div class="a"><span class="j">Engineering Geology</span></div></li>
+        <li class="pub"><div class="t">Effect of a hybrid baffle-flexible barrier system for debris flow mitigation: A real-scale investigation in a natural gully</div><div class="a">B.-J. Kim, W. Jang, T.-H. Kwon, S.-K. Choi, <strong>C.-Y. Yune</strong> · <span class="j">Engineering Geology</span> 371, 108879 · <a href="https://doi.org/10.1016/j.enggeo.2026.108879" target="_blank" rel="noopener">DOI ↗</a></div></li>
       </ol></div>
       <div class="year"><b>2025</b><ol>
-        <li class="pub"><div class="t">Multiscale numerical approach to assess impact forces on cylindrical barriers by debris flows</div><div class="a"><span class="j">Computers and Geotechnics</span></div></li>
-        <li class="pub"><div class="t">Geospatial-Based Risk Analysis of Solar Plants Located in the Mountainous Region of Gangwon Province, South Korea</div><div class="a"><span class="j">Renewable Energy</span></div></li>
-        <li class="pub"><div class="t">Flume investigation of debris flow entrained boulders with cylindrical baffles and a rigid barrier</div><div class="a"><span class="j">Engineering Geology</span></div></li>
+        <li class="pub"><div class="t">Multiscale numerical approach to assess impact forces on cylindrical barriers by debris flows</div><div class="a">W. Jang, H.-H. Lim, E. Cheon, T.-H. Kwon, <strong>C.-Y. Yune</strong>, B.-J. Kim, S.-K. Choi · <span class="j">Computers and Geotechnics</span> 188, 107605 · <a href="https://doi.org/10.1016/j.compgeo.2025.107605" target="_blank" rel="noopener">DOI ↗</a></div></li>
+        <li class="pub"><div class="t">Geospatial-Based Risk Analysis of Solar Plants Located in the Mountainous Region of Gangwon Province, South Korea</div><div class="a">M.D. Adhikari, S.-G. Yum, <strong>C.-Y. Yune</strong> · <span class="j">Renewable Energy</span> 251, 123408 · <a href="https://doi.org/10.1016/j.renene.2025.123408" target="_blank" rel="noopener">DOI ↗</a></div></li>
+        <li class="pub"><div class="t">Flume investigation of debris flow entrained boulders with cylindrical baffles and a rigid barrier</div><div class="a">B.-J. Kim, <strong>C.-Y. Yune</strong> · <span class="j">Engineering Geology</span> 344, 107836 · <a href="https://doi.org/10.1016/j.enggeo.2024.107836" target="_blank" rel="noopener">DOI ↗</a></div></li>
       </ol></div>
       <div class="year"><b>2024</b><ol>
         <li class="pub"><div class="t">Prediction model of undisturbed ground temperature using artificial neural network (ANN) and multiple regressions approach</div><div class="a">M. King, B.-J. Kim, <strong>C.-Y. Yune</strong> · <span class="j">Geothermics</span> 119, 102945 · <a href="https://doi.org/10.1016/j.geothermics.2024.102945" target="_blank" rel="noopener">DOI ↗</a></div></li>
@@ -989,8 +1043,9 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
       <h2><span class="en">People</span><span class="ko">연구실 구성원</span></h2>
     </div>
 
+    <div class="people-top">
     <div class="pi">
-      <div class="av"><span class="en">CY</span><span class="ko">윤</span></div>
+      <img class="av" src="images/pi-yune.jpg" alt="Prof. Chan-Young Yune" width="132" height="132">
       <div>
         <p class="role"><span class="en">Principal Investigator</span><span class="ko">책임교수</span></p>
         <h3><span class="en">Prof. Chan-Young Yune</span><span class="ko">윤찬영 교수</span></h3>
@@ -1001,16 +1056,23 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
         </div>
       </div>
     </div>
+    <figure class="team-photo">
+      <img src="images/lab-group-2024.jpg" alt="EARTH Lab members at the KSCE 2024 Civil Expo" loading="lazy">
+      <figcaption><span class="en">EARTH Lab at the KSCE 2024 Civil Expo, ICC Jeju (October 2024)</span><span class="ko">대한토목학회 2024 CIVIL EXPO, 제주국제컨벤션센터 (2024년 10월)</span></figcaption>
+    </figure>
+    </div>
+
 
     <div class="groups">
       <div><h3><span class="en">Research Professors</span><span class="ko">연구교수</span></h3><ul>
         <li><span class="en">Dr. Beom-Jun Kim</span><span class="ko">김범준 박사</span></li>
-        <li><span class="en">Dr. Ambar Solanki</span><span class="ko">암바르 솔란키 박사</span><small>NRF Brain Pool Fellow</small></li>
+        <li><span class="en">Dr. Ambar Solanki</span><span class="ko">Ambar Solanki 박사</span></li>
       </ul></div>
       <div><h3><span class="en">Ph.D. Students</span><span class="ko">박사과정</span></h3><ul>
         <li>Abitha Selvaraj</li>
-        <li><span class="en">Jeong-Hwan Kim</span><span class="ko">김정환</span></li>
+        <li>김정완</li>
         <li><span class="en">Dong-Ha Kim</span><span class="ko">김동하</span></li>
+        <li>이지훈</li>
       </ul></div>
       <div><h3><span class="en">M.S. Students</span><span class="ko">석사과정</span></h3><ul>
         <li><span class="en">Jun-Seo Lee</span><span class="ko">이준서</span></li>
@@ -1040,10 +1102,10 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
     <div class="oh">
       <div>
         <span class="eyebrow"><span class="en">For Students</span><span class="ko">학생 상담</span></span>
-        <h2><span class="en">Office Hours</span><span class="ko">오피스 아워</span></h2>
+        <h2><span class="en">Office Hours</span><span class="ko">오피스아워</span></h2>
         <p class="lead" style="color:var(--l-muted);margin-top:12px">
-          <span class="en">Open to all students for questions on coursework, research, graduate studies, or career planning. Select an available slot and book online.</span>
-          <span class="ko">수업, 연구, 대학원 진학, 진로 등 어떤 주제든 편하게 상담할 수 있습니다. 아래 예약 링크에서 비어 있는 시간을 선택해 신청하세요.</span>
+          <span class="en">Open to all students for questions on coursework, research, or career planning. Select an available slot and book online.</span>
+          <span class="ko">수업, 연구, 진로 등 어떤 주제든 편하게 상담할 수 있습니다. 아래 예약 링크에서 비어 있는 시간을 선택해 신청하세요.</span>
         </p>
         <ol class="steps">
           <li><span class="en">Select an available time slot</span><span class="ko">비어 있는 시간 선택</span></li>
@@ -1063,7 +1125,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
 </section>
 
 <!-- 8. JOIN -->
-<section class="band join" id="join">
+<section class="band join en" id="join">
   <div class="wrap">
     <span class="eyebrow" style="color:#f4a275"><span class="en">Open Positions</span><span class="ko">모집 안내</span></span>
     <h2><span class="en">Join EARTH Lab</span><span class="ko">연구실 지원 안내</span></h2>
@@ -1096,7 +1158,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
       <a href="#outputs"><span class="en">Publications &amp; Projects</span><span class="ko">연구성과</span></a>
       <a href="#facilities"><span class="en">Facilities</span><span class="ko">보유 장비</span></a>
       <a href="#people"><span class="en">People</span><span class="ko">구성원</span></a>
-      <a href="#join"><span class="en">Join EARTH Lab</span><span class="ko">연구실 지원</span></a>
+      <a class="en" href="#join"><span class="en">Join EARTH Lab</span><span class="ko">연구실 지원</span></a>
     </nav>
     <p class="copy">© 2026 EARTH Lab · <span class="en">Energy, AI, Resilience, Testing &amp; Hazards in Geotechnics</span><span class="ko">강원대학교 지반재해·에너지 연구실</span></p>
   </div>
@@ -1122,8 +1184,11 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
   }
 
   // News cards
+  const koDate = d => { const m = 'JanFebMarAprMayJunJulAugSepOctNovDec'.indexOf(d.slice(0, 3)); return m < 0 ? d : d.slice(-4) + '년 ' + (m / 3 + 1) + '월'; };
   const bgs = ['linear-gradient(150deg,#b8512b,#6b3346)','linear-gradient(150deg,#1f4d7a,#132a45)','linear-gradient(150deg,#6b3346,#1c2747)','linear-gradient(150deg,#8a6a45,#3a2418)'];
   const news = [
+    ['Dec 2026','img:images/gb2026-barrier2-impact.jpg','Our joint experiment featured by NGI','NGI, 공동 실규모 실험 소개','The Norwegian Geotechnical Institute published a news story on the October full-scale debris-flow experiment in Jinbu and its seismic monitoring.','노르웨이 지반공학연구소(NGI)가 10월 진부 실규모 토석류 실험과 지진파 계측 내용을 공식 홈페이지에 소개했습니다.','https://www.ngi.no/en/news/studying-natural-hazard-experiment-at-full-scale-in-south-korea/'],
+    ['Oct 2026','img:images/gb2026-release-drone.jpg','Full-scale barrier test with Geobrugg and NGI','Geobrugg·NGI와 실규모 방호시설 실험 성공','On 14 October we released about 450 m³ of soil and water down the Jinbu gully to test two flexible barriers in series.','10월 14일 진부 실험장에서 토사·물 약 450 m³로 토석류를 발생시켜 연속 설치한 유연 방호시설 2기의 성능을 평가했습니다.','#gb2026'],
     ['2026','img:images/field-baffles-ringnet.jpg','New Paper in Engineering Geology','Engineering Geology 논문 게재','Our full-scale study of a hybrid baffle–flexible barrier system in a natural gully has been published.','자연 계곡에서 배플–유연 방호벽 복합 시스템을 실규모로 검증한 연구가 게재되었습니다.'],
     ['2025','img:images/sim-baffles.jpg','Three Papers Published in Top Journals','국제 학술지 논문 3편 게재','Impact forces on cylindrical barriers (Computers and Geotechnics), boulder-laden flows (Engineering Geology), and solar-plant risk (Renewable Energy).','원통형 구조물 충격력(Computers and Geotechnics), 거석 연행 토석류(Engineering Geology), 산지 태양광 위험도(Renewable Energy).'],
     ['2023','img:images/field-release-tank.jpg','Real-Scale Test Paper in Landslides','실규모 토석류 실험 논문 Landslides 게재','Key findings and lessons learned from full-scale debris-flow experiments in a natural gully.','자연 계곡에서 수행한 실규모 토석류 실험의 핵심 결과와 교훈을 정리했습니다.'],
@@ -1131,8 +1196,8 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
     ['2023','flow','NRF 5-Year Project Launched','한국연구재단 5년 과제 착수','Real-scale experiments and risk assessment of debris-flow–structure interaction started in June 2023.','지반 침식·연행을 고려한 실증 실험 및 리스크 평가 연구를 2023년 6월 시작했습니다.'],
     ['2021','medal','Ministerial Commendation','행정안전부장관 표창','Prof. Chan-Young Yune received a commendation from the Minister of the Interior and Safety.','윤찬영 교수가 행정안전부장관 표창을 수상했습니다.']
   ];
-  document.getElementById('track').innerHTML = news.map(([y, ic, te, tk, de, dk], i) =>
-    `<article class="card-n"><div class="thumb" style="background:${bgs[i % bgs.length]}">${ic.startsWith('img:') ? `<img src="${esc(ic.slice(4))}" alt="" loading="lazy">` : icons[ic]}</div><div class="body"><time>${esc(y)}</time><h3><span class="en">${esc(te)}</span><span class="ko">${esc(tk)}</span></h3><p><span class="en">${esc(de)}</span><span class="ko">${esc(dk)}</span></p></div></article>`).join('');
+  document.getElementById('track').innerHTML = news.map(([y, ic, te, tk, de, dk, link], i) =>
+    `<article class="card-n"><div class="thumb" style="background:${bgs[i % bgs.length]}">${ic.startsWith('img:') ? `<img src="${esc(ic.slice(4))}" alt="" loading="lazy">` : icons[ic]}</div><div class="body"><time><span class="en">${esc(y)}</span><span class="ko">${esc(koDate(y))}</span></time><h3><span class="en">${esc(te)}</span><span class="ko">${esc(tk)}</span></h3><p><span class="en">${esc(de)}</span><span class="ko">${esc(dk)}</span></p>${link ? `<a class="more" href="${esc(link)}"${link.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}><span class="en">${link.startsWith('http') ? 'Read on NGI ↗' : 'See the experiment'}</span><span class="ko">${link.startsWith('http') ? 'NGI 기사 보기 ↗' : '실험 내용 보기'}</span></a>` : ''}</div></article>`).join('');
   const track = document.getElementById('track');
   const step = d => track.scrollBy({left: d * (track.firstElementChild.offsetWidth + 20), behavior: 'smooth'});
   document.getElementById('prev').addEventListener('click', () => step(-1));
@@ -1295,5 +1360,7 @@ footer .copy{grid-column:1/-1;border-top:1px solid var(--line);padding-top:18px;
   onScroll();
 }
 </script>
+<!-- Visit counter: no cookies, statistics visible only after login -->
+<script data-goatcounter="https://earthlab-knu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
